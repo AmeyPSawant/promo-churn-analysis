@@ -1,0 +1,1774 @@
+change_id,account_id,change_month,change_type,from_plan,to_plan,price_delta
+C-00001,A-000002,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00002,A-000007,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00003,A-000013,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00004,A-000016,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00005,A-000028,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00006,A-000032,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00007,A-000042,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00008,A-000048,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00009,A-000050,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00010,A-000069,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00011,A-000069,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00012,A-000073,2024-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00013,A-000086,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00014,A-000091,2024-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00015,A-000092,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00016,A-000108,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00017,A-000111,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00018,A-000115,2025-01,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00019,A-000127,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00020,A-000134,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00021,A-000141,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00022,A-000156,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00023,A-000156,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00024,A-000172,2024-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00025,A-000173,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00026,A-000183,2025-04,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00027,A-000184,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00028,A-000187,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00029,A-000192,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00030,A-000196,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00031,A-000200,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00032,A-000205,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00033,A-000206,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00034,A-000207,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00035,A-000207,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00036,A-000209,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00037,A-000226,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00038,A-000229,2024-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00039,A-000234,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00040,A-000235,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00041,A-000240,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00042,A-000241,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00043,A-000247,2025-03,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00044,A-000265,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00045,A-000267,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00046,A-000268,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00047,A-000271,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00048,A-000276,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00049,A-000313,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00050,A-000318,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00051,A-000321,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00052,A-000351,2025-02,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00053,A-000353,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00054,A-000356,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00055,A-000368,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00056,A-000382,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00057,A-000383,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00058,A-000384,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00059,A-000428,2024-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00060,A-000440,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00061,A-000455,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00062,A-000456,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00063,A-000461,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00064,A-000463,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00065,A-000469,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00066,A-000470,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00067,A-000491,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00068,A-000492,2024-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00069,A-000494,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00070,A-000526,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00071,A-000528,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00072,A-000531,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00073,A-000534,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00074,A-000542,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00075,A-000551,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00076,A-000551,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00077,A-000555,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00078,A-000571,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00079,A-000581,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00080,A-000582,2024-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00081,A-000583,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00082,A-000609,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00083,A-000615,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00084,A-000617,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00085,A-000629,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00086,A-000634,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00087,A-000642,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00088,A-000643,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00089,A-000663,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00090,A-000667,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00091,A-000669,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00092,A-000673,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00093,A-000678,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00094,A-000679,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00095,A-000679,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00096,A-000680,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00097,A-000680,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00098,A-000695,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00099,A-000695,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00100,A-000719,2024-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00101,A-000732,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00102,A-000736,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00103,A-000738,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00104,A-000739,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00105,A-000747,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00106,A-000758,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00107,A-000760,2025-01,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00108,A-000801,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00109,A-000802,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00110,A-000804,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00111,A-000815,2024-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00112,A-000824,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00113,A-000829,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00114,A-000830,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00115,A-000833,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00116,A-000834,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00117,A-000841,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00118,A-000847,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00119,A-000859,2025-02,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00120,A-000874,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00121,A-000876,2024-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00122,A-000877,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00123,A-000880,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00124,A-000882,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00125,A-000886,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00126,A-000886,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00127,A-000889,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00128,A-000895,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00129,A-000910,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00130,A-000923,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00131,A-000933,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00132,A-000941,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00133,A-000945,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00134,A-000953,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00135,A-000953,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00136,A-000959,2024-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00137,A-000959,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00138,A-000961,2024-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00139,A-000966,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00140,A-000973,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00141,A-000974,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00142,A-000975,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00143,A-000976,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00144,A-000986,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00145,A-001001,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00146,A-001002,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00147,A-001005,2025-01,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00148,A-001006,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00149,A-001009,2024-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00150,A-001023,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00151,A-001023,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00152,A-001024,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00153,A-001026,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00154,A-001027,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00155,A-001038,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00156,A-001039,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00157,A-001040,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00158,A-001040,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00159,A-001044,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00160,A-001048,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00161,A-001058,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00162,A-001064,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00163,A-001068,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00164,A-001072,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00165,A-001077,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00166,A-001078,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00167,A-001090,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00168,A-001092,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00169,A-001108,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00170,A-001111,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00171,A-001113,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00172,A-001134,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00173,A-001149,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00174,A-001159,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00175,A-001160,2025-02,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00176,A-001163,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00177,A-001165,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00178,A-001167,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00179,A-001191,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00180,A-001196,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00181,A-001201,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00182,A-001205,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00183,A-001251,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00184,A-001259,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00185,A-001264,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00186,A-001266,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00187,A-001267,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00188,A-001274,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00189,A-001278,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00190,A-001316,2024-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00191,A-001316,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00192,A-001319,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00193,A-001324,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00194,A-001325,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00195,A-001341,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00196,A-001342,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00197,A-001365,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00198,A-001399,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00199,A-001403,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00200,A-001408,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00201,A-001408,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00202,A-001412,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00203,A-001444,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00204,A-001467,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00205,A-001482,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00206,A-001482,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00207,A-001492,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00208,A-001494,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00209,A-001499,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00210,A-001505,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00211,A-001516,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00212,A-001527,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00213,A-001529,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00214,A-001535,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00215,A-001536,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00216,A-001537,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00217,A-001537,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00218,A-001546,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00219,A-001550,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00220,A-001551,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00221,A-001558,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00222,A-001561,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00223,A-001571,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00224,A-001574,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00225,A-001577,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00226,A-001583,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00227,A-001583,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00228,A-001585,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00229,A-001585,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00230,A-001601,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00231,A-001611,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00232,A-001614,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00233,A-001627,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00234,A-001634,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00235,A-001640,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00236,A-001641,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00237,A-001643,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00238,A-001649,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00239,A-001658,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00240,A-001670,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00241,A-001677,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00242,A-001682,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00243,A-001684,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00244,A-001731,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00245,A-001731,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00246,A-001733,2024-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00247,A-001738,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00248,A-001739,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00249,A-001740,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00250,A-001742,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00251,A-001755,2024-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00252,A-001768,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00253,A-001774,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00254,A-001775,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00255,A-001786,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00256,A-001792,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00257,A-001797,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00258,A-001798,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00259,A-001800,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00260,A-001810,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00261,A-001815,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00262,A-001817,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00263,A-001828,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00264,A-001833,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00265,A-001838,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00266,A-001840,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00267,A-001856,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00268,A-001860,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00269,A-001870,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00270,A-001870,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00271,A-001878,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00272,A-001889,2024-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00273,A-001897,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00274,A-001916,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00275,A-001919,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00276,A-001926,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00277,A-001933,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00278,A-001936,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00279,A-001936,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00280,A-001942,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00281,A-001966,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00282,A-001968,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00283,A-001968,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00284,A-001977,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00285,A-001988,2024-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00286,A-001989,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00287,A-001999,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00288,A-001999,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00289,A-002002,2025-04,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00290,A-002007,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00291,A-002024,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00292,A-002036,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00293,A-002038,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00294,A-002042,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00295,A-002046,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00296,A-002050,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00297,A-002064,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00298,A-002070,2024-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00299,A-002074,2025-03,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00300,A-002087,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00301,A-002088,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00302,A-002094,2024-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00303,A-002117,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00304,A-002120,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00305,A-002127,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00306,A-002129,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00307,A-002132,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00308,A-002171,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00309,A-002185,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00310,A-002187,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00311,A-002206,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00312,A-002217,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00313,A-002236,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00314,A-002239,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00315,A-002270,2024-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00316,A-002271,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00317,A-002281,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00318,A-002295,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00319,A-002316,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00320,A-002321,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00321,A-002321,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00322,A-002323,2025-04,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00323,A-002331,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00324,A-002332,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00325,A-002346,2024-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00326,A-002353,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00327,A-002355,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00328,A-002371,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00329,A-002371,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00330,A-002395,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00331,A-002449,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00332,A-002461,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00333,A-002464,2024-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00334,A-002464,2025-03,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00335,A-002464,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00336,A-002465,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00337,A-002467,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00338,A-002472,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00339,A-002472,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00340,A-002492,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00341,A-002500,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00342,A-002505,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00343,A-002509,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00344,A-002514,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00345,A-002521,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00346,A-002549,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00347,A-002566,2024-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00348,A-002579,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00349,A-002582,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00350,A-002588,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00351,A-002591,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00352,A-002596,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00353,A-002599,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00354,A-002600,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00355,A-002611,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00356,A-002613,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00357,A-002624,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00358,A-002625,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00359,A-002627,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00360,A-002647,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00361,A-002654,2024-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00362,A-002662,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00363,A-002664,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00364,A-002665,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00365,A-002667,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00366,A-002669,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00367,A-002669,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00368,A-002671,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00369,A-002672,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00370,A-002678,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00371,A-002683,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00372,A-002690,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00373,A-002691,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00374,A-002694,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00375,A-002702,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00376,A-002703,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00377,A-002707,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00378,A-002709,2024-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00379,A-002715,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00380,A-002721,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00381,A-002727,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00382,A-002731,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00383,A-002734,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00384,A-002739,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00385,A-002751,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00386,A-002781,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00387,A-002782,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00388,A-002788,2024-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00389,A-002793,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00390,A-002807,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00391,A-002813,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00392,A-002815,2024-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00393,A-002826,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00394,A-002829,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00395,A-002833,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00396,A-002835,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00397,A-002835,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00398,A-002847,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00399,A-002859,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00400,A-002864,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00401,A-002865,2024-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00402,A-002901,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00403,A-002903,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00404,A-002905,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00405,A-002918,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00406,A-002932,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00407,A-002934,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00408,A-002939,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00409,A-002941,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00410,A-002941,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00411,A-002941,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00412,A-002944,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00413,A-002944,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00414,A-002945,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00415,A-002950,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00416,A-002954,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00417,A-002965,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00418,A-002985,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00419,A-002986,2024-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00420,A-002986,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00421,A-002993,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00422,A-002995,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00423,A-003008,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00424,A-003010,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00425,A-003013,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00426,A-003014,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00427,A-003020,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00428,A-003020,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00429,A-003022,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00430,A-003024,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00431,A-003031,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00432,A-003032,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00433,A-003033,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00434,A-003042,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00435,A-003049,2025-04,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00436,A-003053,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00437,A-003056,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00438,A-003068,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00439,A-003070,2025-03,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00440,A-003086,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00441,A-003091,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00442,A-003092,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00443,A-003096,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00444,A-003113,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00445,A-003135,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00446,A-003138,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00447,A-003140,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00448,A-003143,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00449,A-003144,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00450,A-003144,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00451,A-003147,2024-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00452,A-003147,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00453,A-003150,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00454,A-003156,2024-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00455,A-003159,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00456,A-003175,2024-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00457,A-003191,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00458,A-003195,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00459,A-003195,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00460,A-003201,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00461,A-003203,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00462,A-003212,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00463,A-003212,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00464,A-003215,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00465,A-003219,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00466,A-003219,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00467,A-003237,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00468,A-003239,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00469,A-003245,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00470,A-003249,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00471,A-003251,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00472,A-003251,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00473,A-003255,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00474,A-003261,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00475,A-003270,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00476,A-003274,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00477,A-003276,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00478,A-003279,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00479,A-003287,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00480,A-003289,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00481,A-003298,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00482,A-003299,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00483,A-003304,2024-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00484,A-003306,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00485,A-003307,2024-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00486,A-003308,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00487,A-003314,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00488,A-003318,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00489,A-003319,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00490,A-003324,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00491,A-003328,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00492,A-003331,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00493,A-003332,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00494,A-003336,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00495,A-003348,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00496,A-003349,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00497,A-003350,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00498,A-003359,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00499,A-003361,2024-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00500,A-003364,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00501,A-003368,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00502,A-003368,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00503,A-003390,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00504,A-003391,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00505,A-003409,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00506,A-003411,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00507,A-003411,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00508,A-003413,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00509,A-003413,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00510,A-003421,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00511,A-003425,2024-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00512,A-003425,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00513,A-003437,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00514,A-003438,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00515,A-003439,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00516,A-003445,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00517,A-003448,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00518,A-003458,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00519,A-003458,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00520,A-003458,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00521,A-003470,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00522,A-003472,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00523,A-003472,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00524,A-003473,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00525,A-003479,2024-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00526,A-003479,2024-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00527,A-003480,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00528,A-003483,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00529,A-003499,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00530,A-003502,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00531,A-003512,2024-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00532,A-003522,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00533,A-003525,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00534,A-003525,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00535,A-003532,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00536,A-003533,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00537,A-003536,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00538,A-003542,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00539,A-003544,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00540,A-003560,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00541,A-003565,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00542,A-003566,2024-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00543,A-003568,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00544,A-003575,2024-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00545,A-003576,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00546,A-003584,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00547,A-003589,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00548,A-003609,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00549,A-003625,2024-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00550,A-003628,2024-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00551,A-003638,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00552,A-003639,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00553,A-003641,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00554,A-003648,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00555,A-003650,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00556,A-003656,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00557,A-003657,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00558,A-003662,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00559,A-003663,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00560,A-003664,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00561,A-003664,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00562,A-003671,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00563,A-003679,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00564,A-003683,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00565,A-003684,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00566,A-003685,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00567,A-003697,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00568,A-003698,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00569,A-003701,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00570,A-003708,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00571,A-003724,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00572,A-003725,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00573,A-003725,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00574,A-003726,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00575,A-003726,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00576,A-003728,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00577,A-003732,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00578,A-003740,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00579,A-003743,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00580,A-003750,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00581,A-003756,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00582,A-003761,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00583,A-003766,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00584,A-003771,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00585,A-003771,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00586,A-003775,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00587,A-003779,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00588,A-003788,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00589,A-003792,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00590,A-003798,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00591,A-003802,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00592,A-003806,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00593,A-003808,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00594,A-003812,2025-04,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00595,A-003819,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00596,A-003822,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00597,A-003823,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00598,A-003823,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00599,A-003828,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00600,A-003833,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00601,A-003841,2024-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00602,A-003851,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00603,A-003854,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00604,A-003861,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00605,A-003870,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00606,A-003871,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00607,A-003876,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00608,A-003879,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00609,A-003893,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00610,A-003893,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00611,A-003905,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00612,A-003915,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00613,A-003927,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00614,A-003930,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00615,A-003932,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00616,A-003932,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00617,A-003940,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00618,A-003942,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00619,A-003949,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00620,A-003958,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00621,A-003963,2024-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00622,A-003965,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00623,A-003972,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00624,A-003990,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00625,A-003993,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00626,A-003999,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00627,A-004004,2025-01,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00628,A-004013,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00629,A-004015,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00630,A-004018,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00631,A-004020,2024-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00632,A-004040,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00633,A-004052,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00634,A-004056,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00635,A-004067,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00636,A-004069,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00637,A-004073,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00638,A-004074,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00639,A-004081,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00640,A-004087,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00641,A-004090,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00642,A-004101,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00643,A-004112,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00644,A-004113,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00645,A-004124,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00646,A-004130,2024-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00647,A-004152,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00648,A-004153,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00649,A-004153,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00650,A-004169,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00651,A-004169,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00652,A-004180,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00653,A-004181,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00654,A-004181,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00655,A-004205,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00656,A-004207,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00657,A-004214,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00658,A-004236,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00659,A-004247,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00660,A-004247,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00661,A-004247,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00662,A-004248,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00663,A-004249,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00664,A-004249,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00665,A-004249,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00666,A-004251,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00667,A-004258,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00668,A-004268,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00669,A-004269,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00670,A-004271,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00671,A-004274,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00672,A-004280,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00673,A-004281,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00674,A-004281,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00675,A-004281,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00676,A-004288,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00677,A-004296,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00678,A-004297,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00679,A-004299,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00680,A-004321,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00681,A-004330,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00682,A-004331,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00683,A-004353,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00684,A-004368,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00685,A-004369,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00686,A-004391,2024-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00687,A-004395,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00688,A-004396,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00689,A-004398,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00690,A-004403,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00691,A-004411,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00692,A-004423,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00693,A-004424,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00694,A-004436,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00695,A-004439,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00696,A-004461,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00697,A-004472,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00698,A-004472,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00699,A-004473,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00700,A-004478,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00701,A-004479,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00702,A-004480,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00703,A-004490,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00704,A-004492,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00705,A-004504,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00706,A-004517,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00707,A-004517,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00708,A-004520,2024-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00709,A-004523,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00710,A-004534,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00711,A-004553,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00712,A-004561,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00713,A-004562,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00714,A-004568,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00715,A-004576,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00716,A-004591,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00717,A-004591,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00718,A-004602,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00719,A-004622,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00720,A-004624,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00721,A-004662,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00722,A-004665,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00723,A-004684,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00724,A-004690,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00725,A-004693,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00726,A-004693,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00727,A-004702,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00728,A-004706,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00729,A-004714,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00730,A-004726,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00731,A-004747,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00732,A-004752,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00733,A-004760,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00734,A-004769,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00735,A-004779,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00736,A-004784,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00737,A-004785,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00738,A-004793,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00739,A-004796,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00740,A-004812,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00741,A-004823,2024-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00742,A-004824,2024-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00743,A-004827,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00744,A-004830,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00745,A-004831,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00746,A-004834,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00747,A-004844,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00748,A-004872,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00749,A-004873,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00750,A-004875,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00751,A-004883,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00752,A-004886,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00753,A-004892,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00754,A-004895,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00755,A-004916,2024-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00756,A-004916,2025-02,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00757,A-004917,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00758,A-004918,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00759,A-004919,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00760,A-004921,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00761,A-004933,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00762,A-004940,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00763,A-004944,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00764,A-004949,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00765,A-004951,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00766,A-004961,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00767,A-004970,2024-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00768,A-004970,2024-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00769,A-004974,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00770,A-004976,2024-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00771,A-004984,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00772,A-005010,2024-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00773,A-005010,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00774,A-005018,2024-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00775,A-005019,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00776,A-005030,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00777,A-005039,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00778,A-005047,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00779,A-005053,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00780,A-005059,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00781,A-005063,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00782,A-005064,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00783,A-005073,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00784,A-005089,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00785,A-005092,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00786,A-005097,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00787,A-005106,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00788,A-005107,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00789,A-005108,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00790,A-005112,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00791,A-005116,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00792,A-005135,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00793,A-005139,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00794,A-005151,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00795,A-005163,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00796,A-005164,2024-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00797,A-005164,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00798,A-005192,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00799,A-005196,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00800,A-005214,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00801,A-005231,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00802,A-005233,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00803,A-005241,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00804,A-005256,2024-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00805,A-005258,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00806,A-005260,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00807,A-005267,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00808,A-005272,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00809,A-005273,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00810,A-005273,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00811,A-005276,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00812,A-005277,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00813,A-005279,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00814,A-005289,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00815,A-005303,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00816,A-005310,2024-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00817,A-005310,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00818,A-005316,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00819,A-005318,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00820,A-005328,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00821,A-005333,2025-02,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00822,A-005333,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00823,A-005343,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00824,A-005344,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00825,A-005356,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00826,A-005372,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00827,A-005373,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00828,A-005379,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00829,A-005382,2024-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00830,A-005390,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00831,A-005393,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00832,A-005398,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00833,A-005399,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00834,A-005402,2025-03,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00835,A-005429,2024-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00836,A-005436,2024-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00837,A-005446,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00838,A-005450,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00839,A-005452,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00840,A-005453,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00841,A-005457,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00842,A-005459,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00843,A-005461,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00844,A-005464,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00845,A-005466,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00846,A-005474,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00847,A-005489,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00848,A-005497,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00849,A-005499,2024-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00850,A-005505,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00851,A-005535,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00852,A-005536,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00853,A-005558,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00854,A-005565,2025-01,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00855,A-005587,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00856,A-005590,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00857,A-005597,2024-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00858,A-005608,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00859,A-005613,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00860,A-005619,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00861,A-005623,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00862,A-005631,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00863,A-005633,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00864,A-005637,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00865,A-005645,2024-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00866,A-005651,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00867,A-005654,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00868,A-005672,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00869,A-005675,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00870,A-005681,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00871,A-005699,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00872,A-005700,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00873,A-005701,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00874,A-005702,2024-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00875,A-005709,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00876,A-005710,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00877,A-005712,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00878,A-005713,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00879,A-005713,2025-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00880,A-005720,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00881,A-005722,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00882,A-005724,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00883,A-005725,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00884,A-005729,2024-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00885,A-005758,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00886,A-005764,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00887,A-005765,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00888,A-005772,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00889,A-005786,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00890,A-005787,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00891,A-005818,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00892,A-005820,2024-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00893,A-005822,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00894,A-005822,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00895,A-005822,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00896,A-005824,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00897,A-005831,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00898,A-005839,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00899,A-005847,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00900,A-005851,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00901,A-005852,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00902,A-005859,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00903,A-005861,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00904,A-005871,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00905,A-005876,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00906,A-005877,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00907,A-005880,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00908,A-005884,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00909,A-005892,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00910,A-005899,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00911,A-005902,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00912,A-005909,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00913,A-005923,2024-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00914,A-005943,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00915,A-005946,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00916,A-005963,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00917,A-005983,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00918,A-006014,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00919,A-006015,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00920,A-006016,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00921,A-006018,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00922,A-006026,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00923,A-006032,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00924,A-006033,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00925,A-006050,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00926,A-006063,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00927,A-006063,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00928,A-006072,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00929,A-006086,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00930,A-006091,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00931,A-006092,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00932,A-006094,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00933,A-006099,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00934,A-006100,2024-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00935,A-006100,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00936,A-006101,2024-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00937,A-006104,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00938,A-006105,2024-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00939,A-006105,2024-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00940,A-006105,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00941,A-006115,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00942,A-006127,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00943,A-006128,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00944,A-006134,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00945,A-006136,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00946,A-006140,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00947,A-006142,2025-02,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00948,A-006146,2024-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00949,A-006148,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00950,A-006156,2024-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00951,A-006169,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00952,A-006171,2024-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00953,A-006188,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00954,A-006188,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00955,A-006194,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00956,A-006201,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00957,A-006208,2025-02,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00958,A-006216,2025-01,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00959,A-006237,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-00960,A-006240,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00961,A-006240,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00962,A-006248,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00963,A-006272,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00964,A-006281,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00965,A-006295,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00966,A-006302,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00967,A-006304,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00968,A-006307,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00969,A-006320,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00970,A-006322,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00971,A-006344,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00972,A-006348,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00973,A-006353,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-00974,A-006366,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00975,A-006376,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00976,A-006378,2024-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00977,A-006380,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00978,A-006382,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00979,A-006386,2024-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00980,A-006386,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00981,A-006387,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00982,A-006391,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00983,A-006399,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-00984,A-006414,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00985,A-006417,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00986,A-006431,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-00987,A-006440,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00988,A-006444,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-00989,A-006449,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00990,A-006449,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00991,A-006449,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-00992,A-006452,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-00993,A-006453,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00994,A-006456,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-00995,A-006468,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-00996,A-006469,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-00997,A-006479,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-00998,A-006481,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-00999,A-006490,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01000,A-006493,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01001,A-006503,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01002,A-006521,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01003,A-006522,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01004,A-006530,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01005,A-006537,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01006,A-006540,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01007,A-006578,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01008,A-006583,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01009,A-006583,2025-03,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01010,A-006584,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01011,A-006586,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01012,A-006591,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01013,A-006601,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01014,A-006604,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01015,A-006606,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01016,A-006625,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01017,A-006634,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01018,A-006638,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01019,A-006640,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01020,A-006644,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01021,A-006659,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01022,A-006667,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01023,A-006671,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01024,A-006681,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01025,A-006684,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01026,A-006684,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01027,A-006700,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01028,A-006703,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01029,A-006707,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01030,A-006715,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01031,A-006725,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01032,A-006731,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01033,A-006745,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01034,A-006747,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01035,A-006751,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01036,A-006754,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01037,A-006755,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01038,A-006756,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01039,A-006763,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01040,A-006771,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01041,A-006771,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01042,A-006784,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01043,A-006796,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01044,A-006808,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01045,A-006809,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01046,A-006822,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01047,A-006830,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01048,A-006836,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01049,A-006857,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01050,A-006864,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01051,A-006875,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01052,A-006879,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01053,A-006891,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01054,A-006925,2024-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01055,A-006925,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01056,A-006945,2025-02,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01057,A-006945,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01058,A-006945,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01059,A-006946,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01060,A-006951,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01061,A-006953,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01062,A-006955,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01063,A-006957,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01064,A-006972,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01065,A-006973,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01066,A-006973,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01067,A-006977,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01068,A-006978,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01069,A-006980,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01070,A-006987,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01071,A-006989,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01072,A-007009,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01073,A-007009,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01074,A-007011,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01075,A-007012,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01076,A-007013,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01077,A-007016,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01078,A-007045,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01079,A-007046,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01080,A-007056,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01081,A-007057,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01082,A-007062,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01083,A-007066,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01084,A-007069,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01085,A-007074,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01086,A-007086,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01087,A-007092,2024-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01088,A-007116,2025-01,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01089,A-007119,2024-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01090,A-007132,2024-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01091,A-007135,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01092,A-007137,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01093,A-007142,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01094,A-007144,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01095,A-007165,2024-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01096,A-007165,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01097,A-007171,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01098,A-007172,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01099,A-007178,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01100,A-007184,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01101,A-007191,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01102,A-007197,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01103,A-007228,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01104,A-007244,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01105,A-007253,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01106,A-007268,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01107,A-007277,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01108,A-007297,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01109,A-007302,2024-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01110,A-007323,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01111,A-007333,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01112,A-007336,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01113,A-007345,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01114,A-007349,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01115,A-007366,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01116,A-007368,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01117,A-007376,2024-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01118,A-007380,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01119,A-007385,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01120,A-007386,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01121,A-007397,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01122,A-007402,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01123,A-007407,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01124,A-007410,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01125,A-007410,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01126,A-007412,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01127,A-007418,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01128,A-007426,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01129,A-007426,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01130,A-007431,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01131,A-007432,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01132,A-007433,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01133,A-007445,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01134,A-007448,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01135,A-007479,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01136,A-007491,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01137,A-007499,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01138,A-007508,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01139,A-007516,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01140,A-007520,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01141,A-007526,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01142,A-007545,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01143,A-007551,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01144,A-007557,2024-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01145,A-007559,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01146,A-007562,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01147,A-007566,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01148,A-007569,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01149,A-007580,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01150,A-007587,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01151,A-007606,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01152,A-007612,2024-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01153,A-007614,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01154,A-007620,2024-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01155,A-007630,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01156,A-007636,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01157,A-007650,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01158,A-007653,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01159,A-007660,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01160,A-007662,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01161,A-007664,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01162,A-007665,2024-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01163,A-007665,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01164,A-007669,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01165,A-007673,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01166,A-007675,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01167,A-007685,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01168,A-007686,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01169,A-007694,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01170,A-007704,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01171,A-007708,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01172,A-007715,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01173,A-007715,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01174,A-007742,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01175,A-007758,2024-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01176,A-007767,2024-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01177,A-007773,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01178,A-007774,2024-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01179,A-007780,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01180,A-007813,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01181,A-007814,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01182,A-007829,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01183,A-007838,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01184,A-007849,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01185,A-007861,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01186,A-007867,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01187,A-007868,2024-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01188,A-007870,2024-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01189,A-007884,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01190,A-007905,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01191,A-007911,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01192,A-007912,2024-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01193,A-007928,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01194,A-007934,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01195,A-007946,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01196,A-007955,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01197,A-007971,2025-02,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01198,A-007974,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01199,A-007976,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01200,A-007985,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01201,A-007988,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01202,A-007993,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01203,A-007995,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01204,A-007995,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01205,A-007999,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01206,A-008011,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01207,A-008012,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01208,A-008021,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01209,A-008022,2025-02,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01210,A-008022,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01211,A-008030,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01212,A-008030,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01213,A-008031,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01214,A-008037,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01215,A-008055,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01216,A-008059,2024-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01217,A-008060,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01218,A-008074,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01219,A-008074,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01220,A-008075,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01221,A-008088,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01222,A-008091,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01223,A-008098,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01224,A-008105,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01225,A-008106,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01226,A-008112,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01227,A-008137,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01228,A-008143,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01229,A-008143,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01230,A-008144,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01231,A-008152,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01232,A-008163,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01233,A-008164,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01234,A-008173,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01235,A-008179,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01236,A-008187,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01237,A-008195,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01238,A-008199,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01239,A-008200,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01240,A-008201,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01241,A-008203,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01242,A-008206,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01243,A-008216,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01244,A-008223,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01245,A-008223,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01246,A-008244,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01247,A-008250,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01248,A-008254,2024-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01249,A-008259,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01250,A-008263,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01251,A-008269,2024-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01252,A-008270,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01253,A-008290,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01254,A-008294,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01255,A-008307,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01256,A-008340,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01257,A-008342,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01258,A-008348,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01259,A-008371,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01260,A-008372,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01261,A-008377,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01262,A-008381,2024-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01263,A-008381,2024-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01264,A-008388,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01265,A-008392,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01266,A-008424,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01267,A-008428,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01268,A-008429,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01269,A-008435,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01270,A-008457,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01271,A-008457,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01272,A-008466,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01273,A-008466,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01274,A-008476,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01275,A-008495,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01276,A-008496,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01277,A-008497,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01278,A-008499,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01279,A-008500,2024-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01280,A-008530,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01281,A-008559,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01282,A-008561,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01283,A-008572,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01284,A-008575,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01285,A-008600,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01286,A-008614,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01287,A-008618,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01288,A-008630,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01289,A-008632,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01290,A-008643,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01291,A-008645,2024-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01292,A-008648,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01293,A-008649,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01294,A-008655,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01295,A-008655,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01296,A-008668,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01297,A-008688,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01298,A-008692,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01299,A-008693,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01300,A-008698,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01301,A-008711,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01302,A-008724,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01303,A-008727,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01304,A-008732,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01305,A-008732,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01306,A-008756,2025-02,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01307,A-008775,2024-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01308,A-008776,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01309,A-008790,2024-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01310,A-008807,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01311,A-008811,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01312,A-008816,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01313,A-008836,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01314,A-008836,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01315,A-008847,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01316,A-008864,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01317,A-008872,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01318,A-008874,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01319,A-008876,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01320,A-008880,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01321,A-008884,2024-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01322,A-008885,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01323,A-008892,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01324,A-008898,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01325,A-008907,2024-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01326,A-008914,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01327,A-008927,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01328,A-008934,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01329,A-008940,2024-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01330,A-008943,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01331,A-008950,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01332,A-008952,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01333,A-008985,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01334,A-008985,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01335,A-008996,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01336,A-009000,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01337,A-009006,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01338,A-009013,2024-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01339,A-009017,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01340,A-009033,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01341,A-009049,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01342,A-009057,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01343,A-009087,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01344,A-009087,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01345,A-009088,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01346,A-009095,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01347,A-009100,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01348,A-009105,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01349,A-009106,2024-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01350,A-009120,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01351,A-009127,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01352,A-009134,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01353,A-009135,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01354,A-009136,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01355,A-009137,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01356,A-009148,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01357,A-009151,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01358,A-009154,2025-04,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01359,A-009158,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01360,A-009203,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01361,A-009206,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01362,A-009230,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01363,A-009230,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01364,A-009235,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01365,A-009240,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01366,A-009243,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01367,A-009253,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01368,A-009266,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01369,A-009288,2025-03,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01370,A-009289,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01371,A-009293,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01372,A-009296,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01373,A-009304,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01374,A-009310,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01375,A-009318,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01376,A-009330,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01377,A-009331,2024-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01378,A-009369,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01379,A-009371,2024-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01380,A-009372,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01381,A-009373,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01382,A-009375,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01383,A-009386,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01384,A-009388,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01385,A-009392,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01386,A-009403,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01387,A-009408,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01388,A-009418,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01389,A-009428,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01390,A-009435,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01391,A-009441,2024-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01392,A-009446,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01393,A-009469,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01394,A-009475,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01395,A-009476,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01396,A-009486,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01397,A-009496,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01398,A-009499,2025-02,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01399,A-009506,2025-04,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01400,A-009508,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01401,A-009514,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01402,A-009525,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01403,A-009530,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01404,A-009533,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01405,A-009534,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01406,A-009536,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01407,A-009542,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01408,A-009543,2025-03,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01409,A-009543,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01410,A-009544,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01411,A-009545,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01412,A-009548,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01413,A-009557,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01414,A-009557,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01415,A-009566,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01416,A-009573,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01417,A-009590,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01418,A-009590,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01419,A-009602,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01420,A-009603,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01421,A-009603,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01422,A-009606,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01423,A-009609,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01424,A-009611,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01425,A-009612,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01426,A-009627,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01427,A-009637,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01428,A-009638,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01429,A-009641,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01430,A-009652,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01431,A-009660,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01432,A-009661,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01433,A-009663,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01434,A-009673,2024-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01435,A-009678,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01436,A-009679,2024-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01437,A-009693,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01438,A-009703,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01439,A-009705,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01440,A-009717,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01441,A-009722,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01442,A-009732,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01443,A-009737,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01444,A-009740,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01445,A-009741,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01446,A-009747,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01447,A-009748,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01448,A-009755,2025-04,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01449,A-009762,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01450,A-009772,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01451,A-009775,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01452,A-009788,2025-04,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01453,A-009795,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01454,A-009807,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01455,A-009813,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01456,A-009827,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01457,A-009835,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01458,A-009845,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01459,A-009854,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01460,A-009857,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01461,A-009858,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01462,A-009860,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01463,A-009863,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01464,A-009868,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01465,A-009872,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01466,A-009877,2025-04,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01467,A-009893,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01468,A-009901,2025-04,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01469,A-009902,2024-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01470,A-009911,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01471,A-009915,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01472,A-009920,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01473,A-009930,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01474,A-009938,2024-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01475,A-009955,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01476,A-009957,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01477,A-009960,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01478,A-009971,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01479,A-010006,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01480,A-010037,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01481,A-010043,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01482,A-010045,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01483,A-010066,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01484,A-010073,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01485,A-010074,2024-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01486,A-010075,2025-02,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01487,A-010078,2025-02,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01488,A-010082,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01489,A-010086,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01490,A-010088,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01491,A-010096,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01492,A-010096,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01493,A-010102,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01494,A-010120,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01495,A-010126,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01496,A-010128,2024-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01497,A-010141,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01498,A-010154,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01499,A-010154,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01500,A-010161,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01501,A-010165,2025-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01502,A-010170,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01503,A-010179,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01504,A-010179,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01505,A-010180,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01506,A-010180,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01507,A-010184,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01508,A-010186,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01509,A-010194,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01510,A-010208,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01511,A-010217,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01512,A-010219,2024-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01513,A-010219,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01514,A-010227,2024-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01515,A-010249,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01516,A-010254,2024-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01517,A-010265,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01518,A-010271,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01519,A-010284,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01520,A-010284,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01521,A-010291,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01522,A-010295,2025-11,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01523,A-010301,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01524,A-010303,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01525,A-010314,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01526,A-010318,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01527,A-010321,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01528,A-010322,2024-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01529,A-010325,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01530,A-010357,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01531,A-010365,2024-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01532,A-010369,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01533,A-010376,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01534,A-010376,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01535,A-010381,2024-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01536,A-010381,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01537,A-010390,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01538,A-010392,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01539,A-010395,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01540,A-010402,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01541,A-010411,2024-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01542,A-010414,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01543,A-010415,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01544,A-010416,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01545,A-010420,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01546,A-010420,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01547,A-010421,2025-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01548,A-010439,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01549,A-010448,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01550,A-010451,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01551,A-010455,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01552,A-010460,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01553,A-010462,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01554,A-010468,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01555,A-010474,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01556,A-010480,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01557,A-010484,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01558,A-010489,2024-10,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01559,A-010489,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01560,A-010489,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01561,A-010496,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01562,A-010504,2025-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01563,A-010509,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01564,A-010523,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01565,A-010530,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01566,A-010535,2024-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01567,A-010535,2025-02,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01568,A-010553,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01569,A-010555,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01570,A-010563,2025-06,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01571,A-010565,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01572,A-010589,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01573,A-010593,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01574,A-010620,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01575,A-010622,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01576,A-010648,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01577,A-010653,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01578,A-010653,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01579,A-010658,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01580,A-010665,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01581,A-010675,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01582,A-010681,2024-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01583,A-010684,2025-01,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01584,A-010690,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01585,A-010704,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01586,A-010712,2025-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01587,A-010712,2025-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01588,A-010725,2024-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01589,A-010741,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01590,A-010747,2025-06,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01591,A-010749,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01592,A-010758,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01593,A-010760,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01594,A-010762,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01595,A-010771,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01596,A-010775,2025-02,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01597,A-010778,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01598,A-010780,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01599,A-010792,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01600,A-010793,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01601,A-010796,2024-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01602,A-010797,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01603,A-010806,2024-11,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01604,A-010807,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01605,A-010825,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01606,A-010826,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01607,A-010831,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01608,A-010836,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01609,A-010853,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01610,A-010857,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01611,A-010861,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01612,A-010875,2025-05,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01613,A-010884,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01614,A-010887,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01615,A-010951,2025-05,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01616,A-010964,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01617,A-010977,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01618,A-010980,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01619,A-010981,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01620,A-010988,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01621,A-011007,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01622,A-011010,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01623,A-011017,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01624,A-011018,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01625,A-011019,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01626,A-011019,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01627,A-011025,2025-10,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01628,A-011041,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01629,A-011043,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01630,A-011049,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01631,A-011050,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01632,A-011057,2025-02,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01633,A-011059,2024-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01634,A-011068,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01635,A-011072,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01636,A-011073,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01637,A-011076,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01638,A-011118,2025-07,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01639,A-011121,2025-08,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01640,A-011138,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01641,A-011162,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01642,A-011172,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01643,A-011183,2024-07,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01644,A-011183,2025-01,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01645,A-011184,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01646,A-011195,2024-11,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01647,A-011206,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01648,A-011216,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01649,A-011219,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01650,A-011222,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01651,A-011225,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01652,A-011226,2025-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01653,A-011229,2024-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01654,A-011236,2025-03,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01655,A-011236,2025-06,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01656,A-011266,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01657,A-011272,2024-12,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01658,A-011275,2025-01,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01659,A-011280,2025-03,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01660,A-011292,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01661,A-011297,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01662,A-011309,2024-08,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01663,A-011310,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01664,A-011312,2025-04,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01665,A-011323,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01666,A-011326,2025-09,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01667,A-011348,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01668,A-011363,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01669,A-011366,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01670,A-011370,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01671,A-011385,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01672,A-011390,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01673,A-011391,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01674,A-011391,2025-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01675,A-011393,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01676,A-011393,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01677,A-011394,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01678,A-011400,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01679,A-011410,2024-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01680,A-011414,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01681,A-011432,2025-03,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01682,A-011434,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01683,A-011435,2025-05,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01684,A-011437,2025-03,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01685,A-011437,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01686,A-011445,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01687,A-011455,2024-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01688,A-011490,2024-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01689,A-011491,2025-02,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01690,A-011492,2025-06,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01691,A-011511,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01692,A-011515,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01693,A-011515,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01694,A-011520,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01695,A-011525,2025-10,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01696,A-011528,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01697,A-011529,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01698,A-011531,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01699,A-011537,2024-11,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01700,A-011549,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01701,A-011552,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01702,A-011564,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01703,A-011577,2025-03,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01704,A-011581,2025-02,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01705,A-011583,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01706,A-011584,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01707,A-011591,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01708,A-011603,2025-07,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01709,A-011604,2024-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01710,A-011604,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01711,A-011617,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01712,A-011642,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01713,A-011657,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01714,A-011666,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01715,A-011668,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01716,A-011671,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01717,A-011672,2024-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01718,A-011681,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01719,A-011684,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01720,A-011693,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01721,A-011703,2025-04,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01722,A-011703,2025-06,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01723,A-011706,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01724,A-011706,2025-09,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01725,A-011710,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01726,A-011720,2025-12,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01727,A-011722,2025-01,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01728,A-011728,2025-01,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01729,A-011729,2025-12,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01730,A-011734,2025-08,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01731,A-011734,2025-10,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01732,A-011735,2024-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01733,A-011735,2025-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01734,A-011749,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01735,A-011760,2025-05,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01736,A-011761,2024-11,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01737,A-011764,2024-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-10.00
+C-01738,A-011764,2025-12,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,35.00
+C-01739,A-011781,2025-06,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01740,A-011787,2024-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,35.00
+C-01741,A-011801,2025-03,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01742,A-011801,2025-05,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01743,A-011806,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01744,A-011829,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01745,A-011840,2025-09,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01746,A-011856,2025-09,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01747,A-011861,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01748,A-011870,2025-08,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01749,A-011870,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01750,A-011872,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01751,A-011875,2025-09,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01752,A-011882,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01753,A-011882,2025-08,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01754,A-011882,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01755,A-011896,2024-07,Downgrade,Fiber 5 Gig Internet,Fiber 2 Gig Internet,-35.00
+C-01756,A-011898,2025-08,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01757,A-011901,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01758,A-011923,2025-04,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01759,A-011935,2025-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01760,A-011940,2025-05,Upgrade,Fiber 2 Gig Internet,Fiber 5 Gig Internet,10.00
+C-01761,A-011941,2025-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01762,A-011945,2024-12,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-35.00
+C-01763,A-011949,2025-11,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01764,A-011950,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01765,A-011952,2025-10,Upgrade,Fiber 1 Gig Internet,Fiber 2 Gig Internet,50.00
+C-01766,A-011953,2024-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01767,A-011965,2025-12,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,15.00
+C-01768,A-011969,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
+C-01769,A-011970,2025-10,Downgrade,Fiber 2 Gig Internet,Fiber 1 Gig Internet,-50.00
+C-01770,A-011973,2025-07,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01771,A-011976,2024-07,Upgrade,Fiber 500 Internet,Fiber 1 Gig Internet,35.00
+C-01772,A-011983,2025-09,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-35.00
+C-01773,A-011998,2025-02,Downgrade,Fiber 1 Gig Internet,Fiber 500 Internet,-15.00
