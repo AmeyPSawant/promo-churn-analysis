@@ -1,4 +1,36 @@
 table.column,table,column,data type,description,origin,source,rules,example
-churn.customer_id,churn,customer_id,Text,Unique customer key,Simulated,https://example.com/churn,Not null and unique per month,C-100234
-churn.promo_code,churn,promo_code,Text,Promo code used on the last order,Simulated,https://example.com/churn,Null means no promo; must exist in promo list,PROMO10
-churn.churned_flag,churn,churned_flag,Integer,1 if the customer churned in the month,Derived,https://example.com/churn,Only 0 or 1,1
+fact_snapshot.month,fact_snapshot,month,Text,"Billing month, YYYY-MM",Simulated,DS-05,"Format YYYY-MM; one row per active account per month",2025-03
+fact_snapshot.account_id,fact_snapshot,account_id,Text,Account key; joins to dim_account,Simulated,DS-05,"Not null; unique together with month",A-000042
+fact_snapshot.tenure_month,fact_snapshot,tenure_month,Integer,"Months since activation; the first billed month is 1",Derived,DS-05,"At least 1; month 1 is the activation month",13
+fact_snapshot.plan,fact_snapshot,plan,Text,Plan held in the month,Derived,DS-04,One of the four Frontier fiber plans,Fiber 1 Gig Internet
+fact_snapshot.promo_segment,fact_snapshot,promo_segment,Text,Promo or no-promo control group,Simulated,DS-05,Only the values Promo or No promo,Promo
+fact_snapshot.promo_months,fact_snapshot,promo_months,Integer,"Length of the promo in months; 0 if no promo",Simulated,DS-05,12 for Promo and 0 for No promo,12
+fact_snapshot.price_paid,fact_snapshot,price_paid,Decimal,Price billed in the month after any discount,Derived,DS-04,"Promo price while the promo runs; rack rate after",119.99
+fact_snapshot.rack_rate,fact_snapshot,rack_rate,Decimal,Standard price charged after the promo,Derived,DS-04,Greater than or equal to price_paid,184.99
+fact_snapshot.discount,fact_snapshot,discount,Decimal,rack_rate minus price_paid,Derived,DS-04,Zero or more,65.00
+fact_snapshot.county_fips,fact_snapshot,county_fips,Text,Five-digit county FIPS; the community key,Simulated,DS-03,Five characters; joins to the FCC extract,06037
+fact_snapshot.churned_flag,fact_snapshot,churned_flag,Integer,1 on the account's last active month,Simulated,DS-05,"Only 0 or 1; at most one 1 per account",1
+dim_account.account_id,dim_account,account_id,Text,Account key,Simulated,DS-05,Unique,A-000042
+dim_account.activation_month,dim_account,activation_month,Text,Month the account started,Simulated,DS-05,Format YYYY-MM,2024-03
+dim_account.first_plan,dim_account,first_plan,Text,Plan at activation,Derived,DS-04,One of the four Frontier fiber plans,Fiber 500 Internet
+dim_account.promo_segment,dim_account,promo_segment,Text,Promo or no-promo control group,Simulated,DS-05,Only the values Promo or No promo,No promo
+dim_account.county_fips,dim_account,county_fips,Text,Five-digit county FIPS,Simulated,DS-03,Five characters,36061
+dim_account.churn_month,dim_account,churn_month,Text,Month of the churn event; blank if active,Derived,DS-05,"Blank or equal to last_month",2025-01
+dim_account.churned,dim_account,churned,Integer,1 if the account churned,Derived,DS-05,Must equal the churned_flag total in fact_snapshot,0
+dim_account.last_month,dim_account,last_month,Text,Last month with a fact_snapshot row,Derived,DS-05,Format YYYY-MM,2025-12
+fact_change.change_id,fact_change,change_id,Text,Plan change key,Derived,DS-05,Unique,C-00001
+fact_change.account_id,fact_change,account_id,Text,Account key; joins to dim_account,Derived,DS-05,Not null,A-000042
+fact_change.change_month,fact_change,change_month,Text,Month of the plan change,Derived,DS-05,Format YYYY-MM,2024-09
+fact_change.change_type,fact_change,change_type,Text,Upgrade or downgrade,Derived,DS-05,Only the values Upgrade or Downgrade,Upgrade
+fact_change.from_plan,fact_change,from_plan,Text,Plan before the change,Derived,DS-04,One of the four Frontier fiber plans,Fiber 500 Internet
+fact_change.to_plan,fact_change,to_plan,Text,Plan after the change,Derived,DS-04,Different from from_plan,Fiber 1 Gig Internet
+fact_change.price_delta,fact_change,price_delta,Decimal,Monthly price change,Derived,DS-04,Positive for an upgrade at the promo price,15.00
+plans_raw.isp,plans_raw,isp,Text,Publishing provider,Real,DS-04,Name as printed on the label,Frontier Communications
+plans_raw.plan_name,plans_raw,plan_name,Text,Plan name as printed on the label,Real,DS-04,Matches the label exactly,Fiber 1 Gig Internet
+plans_raw.speed_down_mbps,plans_raw,speed_down_mbps,Integer,Download speed in Mbps,Real,DS-04,"Source value in kbps divided by 1000",927
+plans_raw.speed_up_mbps,plans_raw,speed_up_mbps,Integer,Upload speed in Mbps,Real,DS-04,"Source value in kbps divided by 1000",954
+plans_raw.promo_price,plans_raw,promo_price,Decimal,Promo price per month,Real,DS-04,From monthly_price in the label file,119.99
+plans_raw.promo_months,plans_raw,promo_months,Integer,Length of the promo in months,Real,DS-04,From intro_rate_time in the label file,2
+plans_raw.price_after_promo,plans_raw,price_after_promo,Decimal,Price after the promo ends,Real,DS-04,"From intro_rate_price; must be greater than promo_price",184.99
+plans_raw.label_url,plans_raw,label_url,Text,Link to the page that shows the label,Real,DS-04,One link per plan,https://frontier.com/shop/internet/fiber-internet/gig
+plans_raw.accessed_date,plans_raw,accessed_date,Date,Date the label was read,Real,DS-04,Format YYYY-MM-DD,2026-12-14
