@@ -369,7 +369,7 @@ Two things to know about these files:
 ```powershell
 Import-Csv data\raw\fcc\fcc_fixed_summary_2026-06-30.csv |
   Where-Object { $_.geography_type -eq 'County' } |
-  Select-Object -First 3 geography_id, geography_desc, technology, biz_res, speed_100_20 |
+  Select-Object -First 3 area_data_type, geography_id, geography_desc, technology, biz_res, speed_100_20 |
   Format-Table -AutoSize
 ```
 
@@ -377,7 +377,7 @@ Import-Csv data\raw\fcc\fcc_fixed_summary_2026-06-30.csv |
 
 ```powershell
 Import-Csv data\raw\fcc\fcc_fixed_summary_2026-06-30.csv |
-  Where-Object { $_.geography_type -eq 'County' -and $_.biz_res -eq 'R' -and $_.technology -eq 'Any Technology' } |
+  Where-Object { $_.geography_type -eq 'County' -and $_.area_data_type -eq 'Total' -and $_.biz_res -eq 'R' -and $_.technology -eq 'Any Technology' } |
   Export-Csv data\raw\fcc\fixed_county_2026-06-30.csv -NoTypeInformation
 ```
 
@@ -402,22 +402,42 @@ $prov | Group-Object geography_id | Sort-Object Count -Descending |
   Select-Object -First 5 Name, Count | Format-Table -AutoSize
 ```
 
-Expect about 3,200 fixed rows (one per county). Expect about 3,200 counties in the provider file, with 1 or more rows each.
+The `Total` filter gave 3,232 fixed rows and 3,232 unique counties on 14 Dec 2026. A join on county is safe when those two numbers match.
 
-5. Check the file sizes before you push. GitHub rejects any file over 100 MB:
+The first run on 14 Dec 2026 gave 12,165 fixed rows, about 4 per county. The cause is `area_data_type`: the file also splits every area into `Total`, `Urban`, `Rural` and `Tribal`. Use `Total` only, as in step 2. If you skip this filter, a join on county gives 4 rows per county and the counts are wrong.
 
-```powershell
-Get-ChildItem data\raw\fcc | Select-Object Name, @{n='MB';e={[math]::Round($_.Length/1MB,1)}} | Format-Table -AutoSize
-```
+The provider file gave 45,366 rows, about 15 providers per county. That is the shape you want: one row per county and provider.
 
-If a raw file is over 100 MB, keep the county extracts and add the raw files to `.gitignore`:
+5. File sizes, measured 14 Dec 2026: fixed summary 86.4 MB, provider summary 36.0 MB, fixed county extract 2.1 MB, provider county extract 3.3 MB.
+
+Both raw files are under the 100 MB limit, so GitHub would take them. Do not commit them. 122 MB in git makes every clone slow, and the files can be downloaded again. Commit the two county extracts and keep the raw files on your disk. Add these lines to `.gitignore`:
 
 ```
 data/raw/fcc/fcc_fixed_summary_2026-06-30.csv
 data/raw/fcc/fcc_provider_summary_2026-06-30.csv
 ```
 
-Write the download steps in `data/raw/README.md` so the raw files can be rebuilt.
+6. Create `data/raw/README.md` so the raw files can be rebuilt. Paste this and change nothing that you have not checked:
+
+```markdown
+# Raw data
+
+These files are downloaded, not versioned. The cleaned extracts next to them are in git.
+
+## FCC Broadband Data Collection, as of 2026-06-30
+
+1. Open https://broadbandmap.fcc.gov/data-download.
+2. Keep the **By State** tab. Set **Availability Data As Of** to **Jun 30, 2026**.
+3. In the **Summary** panel, download **Fixed Broadband Summary by Geography Type - Other Geographies** and **Provider Summary by Geography Type**.
+4. Unzip into `data/raw/fcc/` and rename to `fcc_fixed_summary_2026-06-30.csv` and `fcc_provider_summary_2026-06-30.csv`.
+5. Filter to the county rows (see `docs/ba/airtable/BUILD-STEPS.md`, Step 1.5, B.2). Outputs: `fixed_county_2026-06-30.csv` and `provider_county_2026-06-30.csv`.
+
+Column definitions: `docs/bdc-data-downloads-output.pdf`.
+
+## Census ACS 5-year
+
+Run `python src/fetch_census.py`. It writes `data/raw/census_acs5_county.csv`. The API key stays in `.env`.
+```
 
 ## C. ISP price labels
 
