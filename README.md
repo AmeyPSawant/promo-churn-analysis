@@ -1,49 +1,81 @@
 # Promo Churn Analysis
 
-Does churn rise when a promotional price ends? This project answers that
-question with public broadband data, a simulated subscriber base, and a
-Power BI dashboard.
+Does churn rise when a promotional price ends?
 
-## Status
+**Live page:** https://ameypsawant.github.io/promo-churn-analysis/
 
-Steps 1.1 to 1.6 are complete. The dashboard page is built. Tests and the
-public site are open.
+The live page shows the finding, the live Power BI dashboard, the method, the sources and the limits.
 
 ## The finding
 
-Churn hazard is flat near 0.7 percent per month for tenure months 1 to 12.
-In tenure month 13, when the first full-price bill arrives, it rises to
-3.4 percent. The spike ratio is 4.50.
+- Churn hazard is flat near 0.75% per month for tenure months 1 to 12.
+- In tenure month 13, when the first full-price bill arrives, hazard rises to 3.37%.
+- The spike ratio is 4.50.
+- ARPU is 156.79.
 
-![Dashboard](docs/images/promo-churn-dashboard.png)
+The subscriber base is simulated. The effect is planted (assumption A-01). The project shows the method, not the market.
 
-The base is simulated, so the effect is planted (assumption A-01). The
-project shows the method, not the market.
+## Dashboard
 
-## Data
+GitHub Markdown does not run iframes. So the live embed is on the live page above.
 
-| Source | What it holds | Where |
-|---|---|---|
-| FCC fixed broadband summary | Availability by county, as of 2026-06-30 | `data/raw/fcc/` |
-| Census ACS 5-year, 2023 | Median income and households by county | `data/raw/census_acs5_county.csv` |
-| Frontier broadband labels | Real promo and rack prices, 1,014 labels | `data/raw/labels/` |
-| Simulated subscribers | 12,000 accounts, 168,625 account-months | `data/processed/` |
+This is the same dashboard as a picture, for a fast first look:
 
-The two FCC files are large, so they stay out of git. `data/raw/README.md`
-gives the download path and the filter to rebuild the county extracts.
+![Promo churn dashboard](docs/images/promo-churn-dashboard.png)
 
-## Rebuild
+- Dashboard source: Power BI report `promo-churn`. The `.pbix` is attached to a GitHub Release.
+- The embed link is public because the data is simulated. Never use Publish to web on a report with real customer data. The model is visible to anyone who opens the link.
 
-    python src/fetch_census.py          # needs CENSUS_API_KEY in .env
-    python src/simulate_subscribers.py  # writes the three model tables
+## The four plans
 
-Dashboards: `docs/ba/03-powerbi-build.md` holds the load steps and the DAX
-measures.
+Real plans, read from Frontier broadband labels on 2026-12-14. File: `data/raw/plans_raw.csv`.
+
+| Plan | Down/Up Mbps | Promo | Months | After promo | Jump |
+|---|---|---|---|---|---:|
+| Fiber 500 Internet | 504 / 511 | 104.99 | 2 | 149.99 | +45.00 (+42.9%) |
+| Fiber 1 Gig Internet | 927 / 954 | 119.99 | 2 | 184.99 | +65.00 (+54.2%) |
+| Fiber 2 Gig Internet | 2342 / 2376 | 154.99 | 2 | 234.99 | +80.00 (+51.6%) |
+| Fiber 5 Gig Internet | 5007 / 503 | 164.99 | 2 | 269.99 | +105.00 (+63.6%) |
+
+## Method
+
+1. Download FCC broadband summaries by county and the Census ACS 5-year file.
+2. Read four Frontier fiber plans from the provider's broadband labels: promo price, promo months and price after the promo.
+3. Simulate 12,000 accounts over 24 months. Hazard is 0.7% per month, rising to 4.5% at tenure month 13 for the promo group.
+4. Compare the promo group with a no-promo control. The control ratio is 0.87, close to 1.
+5. Measure hazard on an at-risk basis, not a blended rate.
+
+Scripts: `src/fetch_census.py`, `src/simulate_subscribers.py`.
+
+## Sources
+
+| Source | What it holds |
+|---|---|
+| FCC fixed broadband summary | Availability by county, as of 2026-06-30 |
+| Census ACS 5-year, 2023 | Median income and households by county |
+| Frontier broadband labels | 1,014 labels with real promo and rack prices |
+| Simulated subscribers | 12,000 accounts, 168,625 account-months |
+
+## Limits
+
+- The subscriber base is simulated. The effect is planted. The project shows the method, not the market.
+- Frontier swaps two price fields in its label file and gives speeds in kbps. The project keeps the printed values and records the reading rule.
+- The Fiber 5 Gig upload shows 503 Mbps. This looks like a typing error in the source.
+- One row in the plans file is one market. The four plans may come from four markets.
 
 ## Documents
 
-- `docs/ba/00-project-charter.md`
-- `docs/ba/01-BRD.md`
-- `docs/ba/02-status.md`
-- `docs/ba/03-powerbi-build.md`
-- `docs/ba/airtable/` - the BA artifacts, as imported into Airtable
+- [Charter](docs/ba/00-project-charter.md)
+- [Business requirements](docs/ba/01-BRD.md)
+- [Status](docs/ba/02-status.md)
+- [Power BI build sheet](docs/ba/03-powerbi-build.md)
+- [Airtable workbench](docs/ba/airtable/BUILD-STEPS.md)
+
+## Project state
+
+- All Must requirements (BR-01, BR-02, BR-03, BR-05) are done.
+- BR-04 (Should) is done: the save-offer timing is tenure month 11, so the offer lands before the month 13 bill.
+- BR-06 (Should) is done: the live page, this repository and the complete README are public.
+- Airtable is the BA tracker only. It holds requirements, stories, tests, defects and RAID items. It does not hold fact data.
+
+Free tools only. Public data and simulated subscribers.
