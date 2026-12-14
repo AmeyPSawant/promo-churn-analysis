@@ -3,4 +3,4 @@ DS-01,FCC fixed broadband summary by geography,FCC,https://broadbandmap.fcc.gov/
 DS-02,FCC provider summary by geography,FCC,https://broadbandmap.fcc.gov/data-download,2026-06-30,2026-12-14,Public BDC data; see Data Spec. for BDC Public Data Downloads,data/raw/fcc/provider_county_2026-06-30.csv,Real
 DS-03,"ACS 5-year, B19013 and B11001, county",Census Bureau,"https://api.census.gov/data/2023/acs/acs5?get=NAME,B19013_001E,B11001_001E&for=county:*",ACS 5-year 2023,2026-12-14,Public domain (US Census Bureau),data/raw/census_acs5_county.csv,Real
 DS-04,ISP broadband labels,Frontier Communications,https://frontier.com/pages/consumerlabels,Labels read 2026-12-14,2026-12-14,FCC Broadband Facts labels; provider terms apply,data/raw/labels/consumerLabel_frontier_2026-12-14.csv,Real
-DS-05,Simulated subscriber base,You,,,,src/subscriber_sim.py,,Simulated
+DS-05,Simulated subscriber base,You,,,,src/simulate_subscribers.py,,Simulated
