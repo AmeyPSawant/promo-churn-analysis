@@ -29,7 +29,7 @@ One blended churn rate is reported for the whole base, and the month a promo exp
 ## Objectives and success criteria
 
 | ID | Objective | Target | Pass rule |
-|---|---|---|---|
+|----|---|---|---|
 | O-1 | Report churn as a hazard by tenure month on an at-risk basis | Hazard for tenure months 1 to 24, by market and community | All 24 tenure points present, no blank month; the blended rate appears only for contrast |
 | O-2 | Quantify the churn change at the first full-price bill vs a no-promo control | Month-13 hazard at least 2.0× the steady-state hazard | Spike ratio shown for the promo segment and the no-promo segment; the control ratio sits in 0.8× to 1.2× |
 | O-3 | Test whether a downgrade predicts churn within 6 months | Downgrade 6-month churn at least 2× the upgrade rate | Both rates computed on changes with full follow-up only, with the counts behind each rate |
