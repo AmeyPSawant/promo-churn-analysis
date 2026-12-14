@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 *.db
 *.pbix
+data/raw/fcc

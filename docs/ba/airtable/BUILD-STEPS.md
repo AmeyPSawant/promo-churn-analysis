@@ -328,11 +328,18 @@ Checks, in Python or by eye:
 
 ## B. FCC downloads
 
-1. Go to broadbandmap.fcc.gov, open **Data Download** in the top navigation, then **Nationwide data**.
-2. Pick the newest version in the version selector.
-3. Download the fixed broadband summary by geography type file and the provider summary by geography type file.
-4. Unzip them into `data/raw/fcc/`, and add the as-of date to each name, for example `fcc_fixed_summary_<asof>.csv`.
-5. Read the file specification. The data download page links to documentation that describes each file's columns. Save it in `docs/` and note its name in the `Data Sources` notes for DS-01 and DS-02.
+There is no "Nationwide data" tab on the page now. It has three tabs: **By State**, **By Provider** and **Challenges**. Stay on **By State**. The nationwide summary files are in the **Summary** panel on the left, not behind a tab.
+
+1. Open https://broadbandmap.fcc.gov/data-download (or **Data Download** in the top navigation).
+2. Keep the **By State** tab.
+3. Set **Availability Data As Of** to **Jun 30, 2026 (latest)** with the dropdown at the top left. Write down this as-of date: it goes into the DS-01 and DS-02 notes.
+4. In the **Summary** panel on the left, click the small download (cloud) icon on these two rows:
+   - `Fixed Broadband Summary by Geography Type` > `State, County, Congressional District, Tribal Areas, CBSA (MSA)` > **Fixed Broadband Summary by Geography Type - Other Geographies**. You get `bdc_us_fixed_broadband_summary_by_geography_<as-of>_<revision>.zip`.
+   - `Provider Summary by Geography Type` > **Provider Summary** file. You get `bdc_us_provider_summary_by_geography_<as-of>_<revision>.zip`.
+5. Do not use the **State** panel on the right and do not pick a state. That panel holds per-location rows for one state, and you do not need them. You need the county summary rows only.
+6. Unzip both zip files into `data/raw/fcc/`. Rename the two CSVs to `fcc_fixed_summary_2026-06-30.csv` and `fcc_provider_summary_2026-06-30.csv`.
+7. Click **Data Spec. for BDC Public Data Downloads** (top right) and save the specification in `docs/` as `bdc-data-downloads-output.pdf`. It lists every column. Put the file name in the DS-01 and DS-02 notes.
+8. Both files hold many geography types. You need only the county rows. Make the county extracts now, with the commands in B.2.
 
 File sizes: if a file is over about 50 MB, add `data/raw/fcc/` to `.gitignore` and write the download steps in `data/raw/README.md`.
 
@@ -342,7 +349,75 @@ Capture the headers. In the Visual Studio terminal, run this for each file:
 Get-Content data\raw\fcc\<filename>.csv -TotalCount 3
 ```
 
-Keep the output. Those are the real column names you clean against in Part 2.
+Keep the output. Those are the real column names you clean against later.
+
+The real columns in the Jun 30, 2026 files:
+
+- `fcc_fixed_summary_2026-06-30.csv`: `area_data_type, geography_type, geography_id, geography_desc, geography_desc_full, total_units, biz_res, technology, speed_02_02, speed_10_1, speed_25_3, speed_100_20, speed_250_25, speed_1000_100`
+- `fcc_provider_summary_2026-06-30.csv`: `geography_type, geography_id, geography_desc, data_type, provider_id, res_st_pct, bus_iv_pct`
+
+Two things to know about these files:
+
+- `geography_type` uses `National`, `State`, `County`, `Congressional District`, `Tribal` and `CBSA (MSA)`. There is no `Nationwide` value.
+- The fixed summary is wide: one row per area, per `biz_res` (R = residential, B = business) and per `technology`. The `speed_*` columns are shares from 0 to 1 of `total_units`, not counts. For one number per county, use `biz_res = R` and `technology = Any Technology`, and read `speed_100_20` (share of residential units that can get 100/20 Mbps).
+- The provider summary is long: one row per area and provider. `res_st_pct` is the share of residential units that provider serves there.
+
+## B.2 Make the county extracts
+
+1. Check that county ids are 5-character FIPS codes, like the Census file:
+
+```powershell
+Import-Csv data\raw\fcc\fcc_fixed_summary_2026-06-30.csv |
+  Where-Object { $_.geography_type -eq 'County' } |
+  Select-Object -First 3 geography_id, geography_desc, technology, biz_res, speed_100_20 |
+  Format-Table -AutoSize
+```
+
+2. Write the fixed summary county extract:
+
+```powershell
+Import-Csv data\raw\fcc\fcc_fixed_summary_2026-06-30.csv |
+  Where-Object { $_.geography_type -eq 'County' -and $_.biz_res -eq 'R' -and $_.technology -eq 'Any Technology' } |
+  Export-Csv data\raw\fcc\fixed_county_2026-06-30.csv -NoTypeInformation
+```
+
+3. Write the provider summary county extract:
+
+```powershell
+Import-Csv data\raw\fcc\fcc_provider_summary_2026-06-30.csv |
+  Where-Object { $_.geography_type -eq 'County' -and $_.data_type -eq 'Fixed Broadband' } |
+  Export-Csv data\raw\fcc\provider_county_2026-06-30.csv -NoTypeInformation
+```
+
+4. Count the rows and the providers per county:
+
+```powershell
+$fixed = Import-Csv data\raw\fcc\fixed_county_2026-06-30.csv
+$prov  = Import-Csv data\raw\fcc\provider_county_2026-06-30.csv
+"fixed rows: $($fixed.Count)"
+"provider rows: $($prov.Count)"
+"counties with a fixed row: $(($fixed.geography_id | Sort-Object -Unique).Count)"
+"providers per county, top 5:"
+$prov | Group-Object geography_id | Sort-Object Count -Descending |
+  Select-Object -First 5 Name, Count | Format-Table -AutoSize
+```
+
+Expect about 3,200 fixed rows (one per county). Expect about 3,200 counties in the provider file, with 1 or more rows each.
+
+5. Check the file sizes before you push. GitHub rejects any file over 100 MB:
+
+```powershell
+Get-ChildItem data\raw\fcc | Select-Object Name, @{n='MB';e={[math]::Round($_.Length/1MB,1)}} | Format-Table -AutoSize
+```
+
+If a raw file is over 100 MB, keep the county extracts and add the raw files to `.gitignore`:
+
+```
+data/raw/fcc/fcc_fixed_summary_2026-06-30.csv
+data/raw/fcc/fcc_provider_summary_2026-06-30.csv
+```
+
+Write the download steps in `data/raw/README.md` so the raw files can be rebuilt.
 
 ## C. ISP price labels
 
