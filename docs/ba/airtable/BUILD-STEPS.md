@@ -441,19 +441,194 @@ Run `python src/fetch_census.py`. It writes `data/raw/census_acs5_county.csv`. T
 
 ## C. ISP price labels
 
-1. Pick one fiber ISP as the primary price ladder and 1 or 2 others as cross-checks.
-2. On each ISP's site, find the plan pages and look for a **Broadband Facts** or broadband label link. It is often near the plan details or in the footer.
-3. Some sites ask for an address before they show plans. Use a generic public address in a served area, not your home address.
-4. For each plan, record the monthly price, the promotional period and price, and the price after the promotion.
-5. Pick four speed tiers (about 300, 500, 1000 and 2000 Mbps, or the nearest the ISP offers).
+### C.1 Pick the ISP
 
-Put the rows in `data/raw/plans_raw.csv`. The header is already in that file in this folder; copy it to your repo:
+You need a fiber ISP that (a) shows four speed tiers, (b) publishes a **Broadband Facts** label for each plan, and (c) states an introductory rate with a fixed number of months. Point (c) is the one that matters: your project is about the bill jump when a promo ends, so the price ladder must show a real promo end.
+
+Try these in order and stop at the first whose label page loads and shows `is an introductory rate: Yes`:
+
+1. Frontier Fiber
+2. Verizon Fios
+3. Ziply Fiber
+4. AT&T Fiber
+5. Any regional fiber ISP. Search `<ISP name> broadband facts label` or `<ISP name> broadband labels`.
+
+How to find the labels:
+
+1. Search `<ISP name> broadband labels`. Most ISPs keep one page with a label file for every plan. That page needs no address.
+2. If the labels sit behind the plan pages, note that some sites ask for an address first. Use a public address in a served area (a library, a city hall), not your home address.
+3. Open the label itself. It is a short page or a PDF titled **Broadband Facts**, with the ISP name and the plan name at the top.
+
+If the first ISP shows no introductory rate, or needs a US address you cannot give, move to the next one. Do not invent a promo.
+
+### C.2 Get four labels
+
+1. Take four residential fiber plans: about 300, 500, 1000 and 2000 Mbps download. Take the nearest the ISP sells.
+2. One row per plan. Do not add business, mobile-only or TV/phone bundles.
+3. Keep the ISP name the same in all four rows. That set is your price ladder. Add a second ISP later only as a cross-check.
+
+### C.3 What to record
+
+The label has three price lines. Copy them, do not compute them:
+
+| Label line | CSV column | Rule |
+|---|---|---|
+| **Monthly Price** (when `This monthly price is an introductory rate` is **Yes**) | `promo_price` | Digits and a dot only, for example `44.99`. No `$` and no comma. |
+| **Time the introductory rate applies** | `promo_months` | A whole number of months, for example `12`. If the label says `NA` or has no introductory rate, write `0`. |
+| **Monthly price after the introductory rate** | `price_after_promo` | Digits and a dot only, for example `64.99`. If the label gives no after-price, leave the cell empty and do not estimate. |
+| **Plan name** at the top of the label | `plan_name` | Copy it exactly, for example `Fiber 1 Gig` or `Internet 500`. |
+| **Download Speed** and **Upload Speed** | `speed_down_mbps`, `speed_up_mbps` | Round to the nearest whole number, for example `940`, `880`. |
+| The address of the label page or PDF | `label_url` | One link per plan. Use the plan page that shows the label, or the PDF itself. Not the home page and not one link for all four rows. |
+| Today's date | `accessed_date` | `2026-12-14` format, year first. |
+
+Rules that keep the file honest:
+
+- Record the **Monthly Price** as printed. Do not take off a fee, and do not add equipment, install or tax. Those go in `Additional Charges & Terms`, and this CSV has no column for them.
+- If the price needs autopay or paperless billing, the plan is usable, but write the condition in `plan_name`, for example `Internet 1 Gig (autopay price)`. Do not subtract the discount yourself.
+- Skip a plan that needs a contract longer than 4 months with a big early termination fee. It adds a second reason to stay, and you would not know which reason drives the churn.
+- At least one of your four plans must show `promo_months` of 12. The project assumes a 12-month promo (A-02), so the ladder must show that in the real market. If no plan shows 12, pick another ISP.
+- Every number must come from a label you opened. No placeholder, no average, no memory.
+- If two plans have the same speed, keep the cheaper one and note nothing. Keep one row per speed tier.
+
+Labels come in two wordings. One is a small table with three rows: `This monthly price is an introductory rate: Yes`, `Time the introductory rate applies: 12 months`, `Monthly price after the introductory rate: $64.99`. The other is a sentence, for example `This is a 12 month introductory rate. The post-introductory rate is $105 and subject to change.` Both give the same three numbers. Read the sentence twice if the numbers are in it.
+
+If a label says the monthly price is **not** an introductory rate, write the monthly price in both price columns and `0` in `promo_months`. That plan has no promo. Use it only as a cross-check, not as one of your four ladder plans.
+
+### C.4 Fill the CSV
+
+`data/raw/plans_raw.csv` already has the header in this folder. Copy the file into your repo, keep the header line, and add your 4 rows under it. Use a plain text editor or Visual Studio. Do not open it in Excel: Excel drops the leading zeros on nothing here, but it rewrites the header and the quotes.
 
 ```
 isp,plan_name,speed_down_mbps,speed_up_mbps,promo_price,promo_months,price_after_promo,label_url,accessed_date
+Frontier,Fiber 500,500,500,<promo>,12,<after>,https://<label page>,2026-12-14
 ```
 
-Do not use placeholder or invented prices. Every number must come from a label you opened. Retail label prices exclude autopay discounts.
+Replace each `<...>` with the label value. Keep the column order. Put no comma inside a value.
+
+### C.5 Check the file
+
+```powershell
+$p = Import-Csv data\raw\plans_raw.csv
+"rows: $($p.Count)"
+$p | Select-Object isp, plan_name, speed_down_mbps, promo_price, promo_months, price_after_promo | Format-Table -AutoSize
+$p | Where-Object { [double]$_.price_after_promo -lt [double]$_.promo_price } | Select-Object plan_name
+$p | ForEach-Object { "{0}: jump {1}%" -f $_.plan_name, [math]::Round((([double]$_.price_after_promo / [double]$_.promo_price) - 1) * 100, 1) }
+```
+
+Checks:
+
+1. `rows` is 4.
+2. The second table shows 4 different speeds and no empty price.
+3. The third command returns nothing. After-promo must be higher than promo. If a row appears, the two prices are swapped.
+4. The last command prints the jump for each plan. Note the range. It is your evidence that the promo end is a real price shock, and it goes into the BRD and the charter risk list.
+
+Keep the label pages open until the file is checked. If a number is wrong later, you cannot find the label again.
+
+### C.6 If you use the machine-readable label file
+
+Some ISPs publish one CSV with every label instead of one page per plan. Frontier's file is `consumerLabel.csv`. It is easier to work with, but read the mapping below before you copy a number.
+
+Put the file in `data/raw/labels/` with a dated name: `data/raw/labels/consumerLabel_frontier_2026-12-14.csv`. This folder sits next to `data/raw/fcc/`.
+
+The download sits in the repo root as `consumerLabel.csv`. Run this from the repo root. It makes the folder, moves the file to the new name, checks the copy, and removes the old file from the repo:
+
+```powershell
+$dest   = 'data\raw\labels'
+$name   = 'consumerLabel_frontier_2026-12-14.csv'
+$target = Join-Path $dest $name
+
+New-Item -ItemType Directory -Force $dest | Out-Null
+
+# Look for the file in the repo root first, then in Downloads.
+$src = @('.', "$HOME\Downloads") | ForEach-Object { Join-Path $_ 'consumerLabel.csv' } |
+  Where-Object { Test-Path $_ } | Select-Object -First 1
+if (-not $src) { throw 'consumerLabel.csv not found in the repo root or in Downloads.' }
+if (Test-Path $target) { throw "$target already exists. Delete it first if you want to move the file again." }
+
+Copy-Item $src $target
+$rows = (Import-Csv $target).Count
+if ($rows -lt 1000) { Remove-Item $target; throw "Only $rows rows in the copy. The copy failed. Try again." }
+
+Get-FileHash $src, $target -Algorithm SHA256 | Format-Table Hash, Path -AutoSize
+
+if ($src -like '*\Downloads\*') {
+  "Original stays in Downloads: $src"
+} else {
+  Remove-Item $src
+  "Original removed from the repo: $src"
+}
+"Done: $target ($rows rows)"
+```
+
+Check three things in the output:
+
+1. The two SHA256 hashes are the same.
+2. The last line says `Done:` and a row count.
+3. `git status` does not list `consumerLabel.csv` in the repo root any more.
+
+Commit the dated file. It is 411 KB and it is the evidence for the four prices. Do not open it in Excel and save it, because Excel can change the numbers.
+
+All examples below come from one real row: Fiber 2 Gig Internet, 12-month promo.
+
+| `plans_raw.csv` column | Field in the label file | Example |
+|---|---|---|
+| `isp` | `provider_name` | Frontier Communications |
+| `plan_name` | `service_plan_name` | Fiber 2 Gig Internet |
+| `speed_down_mbps` | `typical_download_speed` divided by 1000 | 2341640 → 2342 |
+| `speed_up_mbps` | `typical_upload_speed` divided by 1000 | 2375960 → 2376 |
+| `promo_price` | `monthly_price` | 69.99 |
+| `promo_months` | `intro_rate_time` | 12 |
+| `price_after_promo` | `intro_rate_price` | 74.99 |
+| `label_url` | the URL of the CSV, or the page you downloaded it from | https://frontier.com/pages/consumerlabels |
+| `accessed_date` | the day you downloaded it | 2026-12-14 |
+
+Three warnings:
+
+1. **The two price fields are swapped in this file.** The FCC specification says `monthly_price` is the price *without* the introductory rate, and `intro_rate_price` is the price *during* the intro. Frontier does the opposite: on every row with `intro_rate = Yes`, `intro_rate_price` is the **higher** number. Example: Fiber 500, `monthly_price` 19.99 and `intro_rate_price` 64.99. Take `monthly_price` as the price the customer pays first and `intro_rate_price` as the price after the promo, as the table says. Write the contradiction in the `rules` cell of the Data Dictionary for `promo_price`, and log it as a defect: the source does not follow the published field spec.
+2. **The speeds are in kbps, not Mbps.** The specification asks for Mbps. `2341640` is 2341.64 Mbps, not 2.3 million Mbps. Divide by 1000 and round. Log this in the same defect as warning 1.
+3. **The file holds one row per market.** `Fiber 500 Internet` appears with `monthly_price` from 19.99 to 104.99. A price is only valid for its own market. Do not mix rows from different markets into one ladder, and check one row against the visual label.
+
+These three points are good material for the report. They are the kind of thing a BA finds when a supplier does not follow its own spec.
+
+First, list the plan names. This tells you the real names to use:
+
+```powershell
+$l = Import-Csv 'data\raw\labels\consumerLabel_frontier_2026-12-14.csv'
+$l | Where-Object { $_.connection_type -eq 'Fixed' } |
+  Group-Object service_plan_name | Sort-Object Count -Descending |
+  Format-Table Count, Name -AutoSize
+```
+
+Next, show each plan's promo length and its most common price triple. Use the four names from the list above:
+
+```powershell
+$want = 'Fiber 500 Internet','Fiber 1 Gig Internet','Fiber 2 Gig Internet','Fiber 5 Gig Internet'
+$l | Where-Object { $_.service_plan_name -in $want -and $_.intro_rate -eq 'Yes' } |
+  Group-Object { '{0}|{1}|{2}|{3}' -f $_.service_plan_name, $_.intro_rate_time, $_.monthly_price, $_.intro_rate_price } |
+  Sort-Object @{e={($_.Name -split '\|')[0]}}, @{e='Count';Descending=$true} |
+  Select-Object @{n='Plan';e={($_.Name -split '\|')[0]}},
+                @{n='Months';e={($_.Name -split '\|')[1]}},
+                @{n='Promo';e={($_.Name -split '\|')[2]}},
+                @{n='After';e={($_.Name -split '\|')[3]}},
+                Count,
+                @{n='DownMbps';e={[int]($_.Group[0].typical_download_speed / 1000)}},
+                @{n='UpMbps';e={[int]($_.Group[0].typical_upload_speed / 1000)}},
+                @{n='unique_plan_id';e={$_.Group[0].unique_plan_id}} |
+  Format-Table -AutoSize
+```
+
+The `Count` column is the number of markets with that price. The top row for each plan is the common price. Use that row, and keep its `unique_plan_id`.
+
+Check one plan row against a visual label. Run this for the row you pick:
+
+```powershell
+$l | Where-Object { $_.unique_plan_id -eq 'PASTE_ID_HERE' } |
+  Select-Object service_plan_name, monthly_price, intro_rate_time, intro_rate_price, typical_download_speed, typical_upload_speed | Format-List
+```
+
+Open the ISP page and read the label for that plan. The three numbers must match.
+
+Keep the `unique_plan_id` of each row you use. It is the only way to find that exact label again.
 
 ## D. Register the sources in Airtable
 
