@@ -648,14 +648,14 @@ Keep the `unique_plan_id` of each row you use. It is the only way to find that e
 
 Check each item before you move on:
 
-- [ ] The Airtable `Coverage gaps` view shows all 6 requirements, and every `coverage` cell reads `GAP`.
-- [ ] The `RAID Log` has 9 entries.
-- [ ] The first push is done. `docs/ba/00-project-charter.md` and `docs/ba/01-BRD.md` render on github.com.
-- [ ] The Airtable CSVs are in `docs/ba/airtable/` and `data/raw/plans_raw.csv` is in the repo.
-- [ ] `git status` shows a clean tree, and `.env` and any `.pbix` file are not tracked.
-- [ ] `data/raw/` contains the Census CSV, both FCC files (or a README that points to them), and `plans_raw.csv`.
-- [ ] DS-01 to DS-05 are logged.
-- [ ] A search of the repo for the first 8 characters of your key finds nothing. In Visual Studio: **Edit** > **Find and Replace** > **Find in Files**.
+- [x] The Airtable `Coverage gaps` view shows all 6 requirements, and every `coverage` cell reads `GAP`.
+- [x] The `RAID Log` has 9 entries.
+- [x] The first push is done. `docs/ba/00-project-charter.md` and `docs/ba/01-BRD.md` render on github.com.
+- [x] The Airtable CSVs are in `docs/ba/airtable/` and `data/raw/plans_raw.csv` is in the repo.
+- [x] `git status` shows a clean tree, and `.env` and any `.pbix` file are not tracked.
+- [x] `data/raw/` contains the Census CSV, both FCC files (or a README that points to them), and `plans_raw.csv`.
+- [x] DS-01 to DS-05 are logged.
+- [x] A search of the repo for the first 8 characters of your key finds nothing. In Visual Studio: **Edit** > **Find and Replace** > **Find in Files**.
 
 ---
 
