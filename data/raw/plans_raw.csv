@@ -1,1 +1,5 @@
 isp,plan_name,speed_down_mbps,speed_up_mbps,promo_price,promo_months,price_after_promo,label_url,accessed_date
+Frontier Communications,Fiber 500 Internet,504,511,104.99,2,149.99,https://frontier.com/shop/internet/fiber-internet/500,2026-12-14
+Frontier Communications,Fiber 1 Gig Internet,927,954,119.99,2,184.99,https://frontier.com/shop/internet/fiber-internet/gig,2026-12-14
+Frontier Communications,Fiber 2 Gig Internet,2342,2376,154.99,2,234.99,https://frontier.com/shop/internet/fiber-internet/2-gig,2026-12-14
+Frontier Communications,Fiber 5 Gig Internet,5007,503,164.99,2,269.99,https://frontier.com/shop/internet/fiber-internet/5-gig,2026-12-14
