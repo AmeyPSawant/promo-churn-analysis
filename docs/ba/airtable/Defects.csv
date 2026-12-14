@@ -1,4 +1,4 @@
-def_id,title,severity,status,found date,fixed date
-DEF-01,Frontier label file swaps monthly_price and intro_rate_price,High,Open,2026-12-14,
-DEF-02,Frontier label file gives speeds in kbps not Mbps,Medium,Open,2026-12-14,
-DEF-03,Fiber 5 Gig upload speed shows 503 Mbps and is probably a typing error,Low,Open,2026-12-14,
+def_id,title,severity,status,found date,fixed date,test case
+DEF-01,Frontier label file swaps monthly_price and intro_rate_price,High,Open,2026-12-14,,TC-05
+DEF-02,Frontier label file gives speeds in kbps not Mbps,Medium,Open,2026-12-14,,TC-05
+DEF-03,Fiber 5 Gig upload speed shows 503 Mbps and is probably a typing error,Low,Open,2026-12-14,,TC-05

@@ -4,7 +4,9 @@ Does churn rise when a promotional price ends?
 
 **Live page:** https://ameypsawant.github.io/promo-churn-analysis/
 
-The live page shows the finding, the live Power BI dashboard, the method, the sources and the limits.
+**Power BI dashboard:** [Open the live dashboard](https://app.powerbi.com/view?r=eyJrIjoiZWRmYWE4MDAtMjk4MC00NTZiLWI3MjAtM2QwNDFjZWIxM2NmIiwidCI6IjAzNWRkZWY2LTI0MzMtNDhiNi04NTI2LTcwY2E4MTgxZjc2ZCIsImMiOjN9)
+
+**Airtable BA workbench:** [Open the shared view](https://airtable.com/app6ykW4ppi6673uP/shrZwRhZ07JPkXqM1)
 
 ## The finding
 
@@ -17,11 +19,7 @@ The subscriber base is simulated. The effect is planted (assumption A-01). The p
 
 ## Dashboard
 
-GitHub Markdown does not run iframes. So the live embed is on the live page above.
-
-This is the same dashboard as a picture, for a fast first look:
-
-![Promo churn dashboard](docs/images/promo-churn-dashboard.png)
+GitHub Markdown does not run iframes. Use the Power BI link above, or see the live embed on the live page.
 
 - Dashboard source: Power BI report `promo-churn`. The `.pbix` is attached to a GitHub Release.
 - The embed link is public because the data is simulated. Never use Publish to web on a report with real customer data. The model is visible to anyone who opens the link.
@@ -70,6 +68,8 @@ Scripts: `src/fetch_census.py`, `src/simulate_subscribers.py`.
 - [Status](docs/ba/02-status.md)
 - [Power BI build sheet](docs/ba/03-powerbi-build.md)
 - [Airtable workbench](docs/ba/airtable/BUILD-STEPS.md)
+- [Airtable shared view](https://airtable.com/app6ykW4ppi6673uP/shrZwRhZ07JPkXqM1)
+- [Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZWRmYWE4MDAtMjk4MC00NTZiLWI3MjAtM2QwNDFjZWIxM2NmIiwidCI6IjAzNWRkZWY2LTI0MzMtNDhiNi04NTI2LTcwY2E4MTgxZjc2ZCIsImMiOjN9)
 
 ## Project state
 
