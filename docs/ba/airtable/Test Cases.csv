@@ -1,0 +1,3 @@
+tc_id,title,type,steps,expected,actual,result,run date,evidence
+TC-01,No duplicate customer keys,"Data quality","Group the churn extract by customer_id and month; count rows per group.","Every group has exactly 1 row.",,Not run,,
+TC-02,Promo churn total matches source,"Reconciliation","Sum churned customers with a promo code in the extract. Compare with the CRM promo churn count.","Both totals are equal.",,Not run,,

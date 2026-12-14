@@ -1,0 +1,10 @@
+id,type,description,impact,mitigation,status
+R-01,Risk,Census API key leaks to GitHub,High,"Key in environment variable only, .env in .gitignore, search repo for the first 8 characters before going public, request a new key if exposed",Open
+R-02,Risk,"Airtable free cap (1,000 records) exceeded",Medium,"Keep fact data out, check the record count weekly, export and archive closed items",Open
+R-03,Risk,Free Power BI cannot create a public embed link,Medium,"Vercel-hosted web dashboard plus screenshots, PDF export, and .pbix as a GitHub Release asset",Open
+A-01,Assumption,Subscriber behavior is simulated; effects are planted,High,"Disclosed in README, charter, and dashboard Method page",Open
+A-02,Assumption,Promo lasts 12 months; first full-price bill is tenure month 13,Medium,Parameterized in simulator and documented in BRD,Open
+A-03,Assumption,FCC availability is a proxy for competition; not actual subscriptions,Medium,State as a limitation in methodology,Open
+D-01,Decision,County = community; state = market,Low,"Both FCC and Census publish at county level, so joins are clean",Closed
+D-02,Decision,Simulate in Python; model and visualize in Power BI,Low,Stateful month-by-month loop is impractical in M,Closed
+D-03,Decision,Airtable holds BA artifacts only; not fact data,Low,Free-plan record cap,Closed

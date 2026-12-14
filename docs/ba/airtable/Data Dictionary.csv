@@ -1,0 +1,4 @@
+table.column,table,column,data type,description,origin,source,rules,example
+churn.customer_id,churn,customer_id,Text,Unique customer key,Simulated,https://example.com/churn,Not null and unique per month,C-100234
+churn.promo_code,churn,promo_code,Text,Promo code used on the last order,Simulated,https://example.com/churn,Null means no promo; must exist in promo list,PROMO10
+churn.churned_flag,churn,churned_flag,Integer,1 if the customer churned in the month,Derived,https://example.com/churn,Only 0 or 1,1

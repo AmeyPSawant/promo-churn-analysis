@@ -1,0 +1,6 @@
+ds_id,name,publisher,URL,version or as-of date,access date,license or terms,raw file name,origin
+DS-01,FCC fixed broadband summary by geography,FCC,,,,,,Real
+DS-02,FCC provider summary by geography,FCC,,,,,,Real
+DS-03,"ACS 5-year, B19013 and B11001, county",Census Bureau,,,,,,Real
+DS-04,ISP broadband labels,The ISP(s),,,,,,Real
+DS-05,Simulated subscriber base,You,,,,src/subscriber_sim.py,,Simulated

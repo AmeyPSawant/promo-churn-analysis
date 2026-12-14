@@ -1,0 +1,7 @@
+story_id,as_a,i_want,so_that,acceptance_criteria,requirement
+US-01,VP Retention,churn by tenure month on an at-risk basis,I can see when customers leave,"Given the dashboard, when I select tenure month 13, then it shows hazard, at-risk count, and churn count",BR-01
+US-02,Pricing Manager,promo vs no-promo hazard at month 13,I can judge the cost of promo expiry,"Given the Promo Segment slicer, when I select No promo, then the spike ratio is near 1",BR-02
+US-03,Promotions Analyst,to filter by market and competition tier,I can target segments,"Given a market slicer, when I select a market, then every visual filters to it",BR-02
+US-04,Retention Manager,downgrade vs upgrade outcomes,I can flag accounts at risk,"Given the plan-change visual, then rates exclude changes without 6 months of follow-up",BR-03
+US-05,Finance partner,definitions and reconciliation evidence,I can trust the figures,"Given the Method page, then each metric's definition is shown and matches the BRD",BR-05
+US-06,Portfolio reviewer,a public site and repository,I can review the work quickly,"Given the repo URL, then the README explains purpose, method, and how to reproduce",BR-06

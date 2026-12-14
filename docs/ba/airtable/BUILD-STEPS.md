@@ -1,0 +1,400 @@
+# Promo Churn - BA Workbench: build and workbench steps
+
+Covers Step 1.3 (traceability and RAID in Airtable), Step 1.4 (charter and BRD, load requirements and stories), Step 1.4b (copy the files into the repo and push to GitHub for the first time), Step 1.5 (accumulate the data) and Step 1.6 (exit checklist).
+
+## 0. Start the base
+
+1. Sign in at airtable.com. Go to https://airtable.com/create, or **Create** > **Start from scratch** on the home screen.
+2. If the AI builder prompt opens, close it (**Skip** / **X**). Do not use a template.
+3. Name the base exactly: `Promo Churn - BA Workbench`.
+4. Airtable makes `Table 1`. Click the table name and rename it to `Requirements`.
+5. Delete the example fields you do not need: `Notes`, `Assignee`, `Attachments`, and any rollup field such as `Attachment Sum.` Keep `Name` (you rename it in step 1) and `Status`.
+
+## 1. Build the tables
+
+Fast way: import the CSV files in this folder.
+
+For each file: click **Add or import** (left sidebar, under the table list) > **CSV file** > choose the file. Airtable names the new table after the file and makes the first column the primary field. Rename the table if the name is not exact.
+
+| File | Table name |
+|---|---|
+| Requirements.csv | Requirements |
+| User Stories.csv | User Stories |
+| Data Sources.csv | Data Sources |
+| Data Dictionary.csv | Data Dictionary |
+| Test Cases.csv | Test Cases |
+| Defects.csv | Defects |
+| RAID Log.csv | RAID Log |
+
+Then set the field types. Click the field header > **Edit field** > **Field type**.
+
+- `Requirements.type` > **Single select**: Business, Functional, Non-functional, Data
+- `Requirements.priority` > **Single select**: Must, Should, Could, Won't
+- `Requirements.status` > **Single select**: Draft, Approved, Implemented, Verified
+- `Data Sources.origin` > **Single select**: Real, Derived, Simulated
+- `Data Dictionary.origin` > **Single select**: Real, Derived, Simulated
+- `Test Cases.type` > **Single select**: Data quality, Reconciliation, DAX, UAT, Web
+- `Test Cases.result` > **Single select**: Not run, Pass, Fail
+- `Defects.severity` > **Single select**: Critical, High, Medium, Low
+- `Defects.status` > **Single select**: Open, In progress, Fixed, Closed
+- `Test Cases.evidence` > **Attachment**
+- Date fields (`run date`, `found date`, `fixed date`, `version or as-of date`, `access date`) > **Date**
+- Long text (`description`, `steps`, `acceptance_criteria`, `mitigation`) > **Long text**
+
+Note on the User Stories import: the `requirement` column holds BR ids. It imports as text. You replace it with a real link field in Step 1.3, part A, so the links point at the Requirements records.
+
+---
+
+# Step 1.3: Traceability and RAID in Airtable
+
+## A. Create the link fields first
+
+The rollup depends on a real link between Requirements and Test Cases, so build that first.
+
+1. Open the `Requirements` table. At the right end of the header row, click **+** and name the field `linked tests`.
+2. In the field-type dropdown, choose **Link to another record**.
+3. Under "Select a table to link to", choose `Test Cases`.
+4. Leave **Allow linking to multiple records** on and **Create a linked record field in Test Cases** checked. Click **Create field**.
+5. Open `Test Cases`. A new field named `Requirements` now exists. Click the small arrow on its header > **Edit field**, rename it `requirement`, and save.
+
+Airtable creates link fields in pairs. If you earlier made a separate `requirement` field in Test Cases by hand, it is not connected to anything. Delete it (header arrow > **Delete field**) and rebuild it using steps 1 to 5.
+
+If a dialog named **Add lookup fields?** opens after you create a link field, click **Cancel**. The link field stays. No lookup fields are added.
+
+Repeat the same pattern for these pairs, renaming the auto-created reverse field each time:
+
+| Create in | Field name | Links to | Rename the reverse field to |
+|---|---|---|---|
+| Requirements | `linked stories` | User Stories | `requirement` |
+| Defects | `test case` | Test Cases | `defects` |
+| Data Dictionary | `source` | Data Sources | `dictionary entries` |
+
+One exception: for `Data Dictionary.source`, turn **Allow linking to multiple records** OFF. One column comes from one source.
+
+Check: `Requirements` has `linked stories` and `linked tests`. `User Stories` and `Test Cases` each have one `requirement` field. `Defects` has `test case` and `Test Cases` has `defects`. `Data Dictionary` has `source` and `Data Sources` has `dictionary entries`. Rename any field that Airtable suffixed, for example `requirement 2`, back to the exact name.
+
+## B. Rollup field `test count`
+
+1. In `Requirements`, click **+**, name it `test count`, and choose **Rollup**.
+2. In "Select a linked record field", pick `linked tests`.
+3. In "Select a field from Test Cases to roll up", pick `tc_id`.
+4. In the aggregation dropdown, choose **COUNTA(values)**, then click **Create field**.
+
+This counts how many test cases are linked to each requirement. It shows 0 for now.
+
+## C. Formula field `coverage`
+
+1. Click **+**, name it `coverage`, and choose **Formula**.
+2. In the formula box, type this yourself:
+
+```
+IF({test count}>0,"Covered","GAP")
+```
+
+Typing `{` opens an autocomplete list of your fields. If you paste from a document, the quotes can turn curly, and curly quotes break the formula, so retype them. Make sure `{test count}` matches your rollup name exactly, including capitalization.
+
+3. Click **Create field**. Every requirement now shows `GAP`. That is correct until tests are linked in Part 5.
+
+## D. The `Coverage gaps` view
+
+1. In the left sidebar, find the list of views under the table name. It starts with `Grid view`.
+2. Click **Create new...** or the **+**, choose **Grid**, name it `Coverage gaps`, and click **Create new grid view**.
+3. In the top toolbar, click **Filter** > **+ Add condition**.
+4. Set the first dropdown to `coverage`, the second to `is`, and type `GAP` in the box.
+5. Optionally click **Hide fields** and keep only: req_id, title, type, priority, status, test count, coverage.
+
+This view is your to-do list for testing. At the end it must be empty for every Must requirement.
+
+## E. RAID log: field types, then the 9 starter entries
+
+1. In `RAID Log`, make `type` a **Single select** with options Risk, Assumption, Issue, Decision. If it is a text field, click the header arrow > **Edit field**, change the type, and Airtable converts the existing values.
+2. Make `impact` a **Single select** (High, Medium, Low) and `status` a **Single select** (Open, Mitigated, Closed).
+3. The 9 rows are already in `RAID Log.csv`. If you imported that file, check the count: R-01 to R-03, A-01 to A-03, D-01 to D-03.
+4. If you did not import the file: click the first cell of the first empty row, then paste the rows below. If Airtable asks whether to add records, confirm. If nothing happens, type the first few by hand.
+
+```
+id	type	description	impact	mitigation	status
+R-01	Risk	Census API key leaks to GitHub	High	Key in environment variable only, .env in .gitignore, search repo for the first 8 characters before going public, request a new key if exposed	Open
+R-02	Risk	Airtable free cap (1,000 records) exceeded	Medium	Keep fact data out, check the record count weekly, export and archive closed items	Open
+R-03	Risk	Free Power BI cannot create a public embed link	Medium	Vercel-hosted web dashboard plus screenshots, PDF export, and .pbix as a GitHub Release asset	Open
+A-01	Assumption	Subscriber behavior is simulated; effects are planted	High	Disclosed in README, charter, and dashboard Method page	Open
+A-02	Assumption	Promo lasts 12 months; first full-price bill is tenure month 13	Medium	Parameterized in simulator and documented in BRD	Open
+A-03	Assumption	FCC availability is a proxy for competition, not actual subscriptions	Medium	State as a limitation in methodology	Open
+D-01	Decision	County = community, state = market	Low	Both FCC and Census publish at county level, so joins are clean	Closed
+D-02	Decision	Simulate in Python; model and visualize in Power BI	Low	Stateful month-by-month loop is impractical in M	Closed
+D-03	Decision	Airtable holds BA artifacts only, not fact data	Low	Free-plan record cap	Closed
+```
+
+The field name is `mitigation`, not `mitigation or rationale`. Keep the field name exact even though the pasted header says more.
+
+---
+
+# Step 1.4: Charter and BRD
+
+## 1. Create the files
+
+In Solution Explorer, switch to Folder View (the toggle icon in its toolbar).
+
+Right-click `docs/ba` > **Add** > **New File...** (or **New Item...**), name it `00-project-charter.md`, and repeat for `01-BRD.md`.
+
+Both files are already written in `docs/ba/`. Copy them into your repo at the same paths. Visual Studio does not preview Markdown by default. Check the rendering after you push to GitHub, or install a Markdown editor from **Extensions** > **Manage Extensions**.
+
+Paths:
+- `docs/ba/00-project-charter.md`
+- `docs/ba/01-BRD.md`
+
+## 2. Charter, section by section
+
+The charter uses this skeleton. Replace the version date and author if they change.
+
+```markdown
+# Project Charter: Promotion Expiry, Pricing & Churn Analysis
+
+| Version | Date | Author | Status |
+|---|---|---|---|
+| 0.1 | 2026-12-13 | Amey Sawant | Draft |
+
+> **Disclosure.** Self-directed portfolio project simulating a business-analyst
+> engagement. Stakeholders are role-based personas, not real people. Subscriber
+> behavior is simulated on real geography (FCC, Census) and real published pricing.
+
+## 1. Purpose
+## 2. Objectives
+## 3. Scope
+## 4. Stakeholder personas
+## 5. Assumptions and constraints
+## 6. Deliverables
+## 7. Milestones
+```
+
+Keep those 7 sections and those headings. Do not rename them. The disclosure line stays at the top, above section 1.
+
+## 3. BRD, section by section
+
+Create `01-BRD.md` with these headings, in this order:
+
+1. `## Document control` - the same version table as the charter.
+2. `## Business context` - 3 to 4 sentences about a hypothetical community-based fiber operator that sells on 12-month promotional price locks, then moves customers to the standard price.
+3. `## Current state and problem` - one blended churn rate is reported, and the month a promo expires is invisible inside it.
+4. `## Objectives and success criteria` - table of O-1 to O-6, each with a measurable target and a pass rule.
+5. `## Business requirements` - table of BR-01 to BR-06, with priority and acceptance criterion.
+6. `## Metric definitions` - the 11 terms, copied exactly. This is the most important section: your SQL and DAX must follow these definitions.
+7. `## Out of scope`
+8. `## Assumptions, risks, and dependencies` - link to the RAID Log ids A-01 to A-03, R-01 to R-03, D-01 to D-03.
+9. `## Glossary` - hazard, at-risk, tenure month, promo expiry, rack rate, ARPU, adds and drops.
+
+## 4. Load requirements and stories into Airtable
+
+### 4.1 Requirements
+
+`Requirements.csv` holds BR-01 to BR-06: req_id, title, type = Business, priority, status = Draft. The acceptance criterion is in `description`.
+
+Check the import:
+
+1. `Requirements` shows 6 rows: BR-01 to BR-06.
+2. `test count` reads 0 and `coverage` reads `GAP` on every row.
+3. `Coverage gaps` shows all 6 rows.
+
+If BR-01 to BR-06 already existed, do not import a second copy. Compare the two tables, keep one, and delete the other.
+
+### 4.2 User Stories
+
+`User Stories.csv` holds US-01 to US-06.
+
+The file carries a `requirement` column with the BR id for each story. Text values become links only if the link field already exists. So:
+
+1. Make sure the `requirement` link field exists in `User Stories` (Step 1.3, part A).
+2. Import the file, or paste the rows into the existing table.
+3. If the import made a plain text field named `requirement` beside the link field, the link field is the one with a record picker. Delete the text one.
+4. Check each cell: US-01 shows BR-01, US-02 shows BR-02, US-03 shows BR-02, US-04 shows BR-03, US-05 shows BR-05, US-06 shows BR-06.
+
+BR-04 has no story. That is deliberate: BR-04 is a Should requirement, and its story arrives with the save-offer design in Part 4.
+
+## 5. Commit and push
+
+Do the copy step below first, then commit and push. The full first-time push is in Step 1.4b.
+
+---
+
+# Step 1.4b: Copy the files into the repo, then push to GitHub
+
+Git can only sync files that sit inside the repo folder `D:\Projects\promo-churn-analysis`. Your CSV files are at another place on the computer, so git cannot see them. Copy them in, then work only on the copies inside the repo.
+
+## 1. Put each file at the right path
+
+Make the folder `docs\ba\airtable\` first: right-click `docs\ba` in Solution Explorer (Folder View) > **Add** > **New Folder**, and name it `airtable`.
+
+| File in this chat folder | Path in your repo |
+|---|---|
+| `docs/ba/00-project-charter.md` | `docs\ba\00-project-charter.md` |
+| `docs/ba/01-BRD.md` | `docs\ba\01-BRD.md` |
+| `airtable-workbench/Requirements.csv` | `docs\ba\airtable\Requirements.csv` |
+| `airtable-workbench/User Stories.csv` | `docs\ba\airtable\User Stories.csv` |
+| `airtable-workbench/Data Sources.csv` | `docs\ba\airtable\Data Sources.csv` |
+| `airtable-workbench/Data Dictionary.csv` | `docs\ba\airtable\Data Dictionary.csv` |
+| `airtable-workbench/Test Cases.csv` | `docs\ba\airtable\Test Cases.csv` |
+| `airtable-workbench/Defects.csv` | `docs\ba\airtable\Defects.csv` |
+| `airtable-workbench/RAID Log.csv` | `docs\ba\airtable\RAID Log.csv` |
+| `airtable-workbench/BUILD-STEPS.md` | `docs\ba\airtable\BUILD-STEPS.md` |
+| `data/raw/plans_raw.csv` | `data\raw\plans_raw.csv` |
+
+How to copy on Windows: download the file from the chat, open the download folder and the repo folder side by side in File Explorer, then drag the file across. Do not change a file name: Airtable names the base and the tables from these files.
+
+When the copies are in the repo, delete or archive the old copies outside the repo. Two copies drift, and you will edit the wrong one.
+
+## 2. Check `.gitignore` before the first commit
+
+Your `.gitignore` already has these lines: `.env`, `.vs/`, `.venv/`, `__pycache__/`, `*.pyc`, `*.db`, `*.pbix`. That is correct. Keep them:
+
+- `.env` holds your Census API key. It must never reach GitHub (risk R-01).
+- `*.pbix` stays out of git history. The Power BI file goes out as a GitHub Release asset.
+
+Add one line now if an FCC file is over about 50 MB (Step 1.5, part B):
+
+```
+data/raw/fcc/
+```
+
+The Spell Checker warnings on `.venv`, `__pycache__` and `.pbix` are spelling only. They do not stop a commit. To clear them, right-click the file > **Spell Checker**.
+
+## 3. First commit and first push
+
+Your repo has no commit yet: `.gitignore` and `README.md` show `U` (untracked). Do this once. After that, every step is only Commit All and Push.
+
+### Option A: Visual Studio
+
+1. Save every file: **Ctrl+Shift+S**.
+2. **View** > **Git Changes**. The list shows your new files.
+3. Check that `.env` is **not** in the list. If it is, stop and fix `.gitignore` first.
+4. Type the message: `docs: add charter, BRD and Airtable import files`
+5. Click **Commit All**.
+6. The window now shows **Publish to GitHub**, because the repo has no remote yet. Click it.
+7. Sign in to GitHub if Visual Studio asks.
+8. Repository name: `promo-churn-analysis`. Visibility: **Public**. Click **Publish**.
+9. Open github.com and check the repo: the files are there, and `docs/ba/00-project-charter.md` renders as a page, not as raw text.
+
+### Option B: terminal (use this if the Publish button is missing)
+
+```powershell
+cd D:\Projects\promo-churn-analysis
+git add .
+git status
+```
+
+Read the `git status` output. `.env`, `.venv` and any `.pbix` file must **not** be in the staged list. Then:
+
+```powershell
+git commit -m "docs: add charter, BRD and Airtable import files"
+```
+
+Make an empty repo on github.com first: **+** > **New repository**, name `promo-churn-analysis`, **Public**, and do not add a README, a .gitignore or a licence. Then:
+
+```powershell
+git remote add origin https://github.com/<your-username>/promo-churn-analysis.git
+git branch -M main
+git push -u origin main
+```
+
+When a window asks you to sign in, sign in to GitHub in the browser. If it asks for a password, paste a personal access token, not your account password. Make one at github.com > **Settings** > **Developer settings** > **Personal access tokens** > **Tokens (classic)** > **Generate new token**, tick `repo`, copy the token, and paste it as the password. Keep the token out of the repo.
+
+## 4. Push after the first time
+
+1. **View** > **Git Changes**.
+2. Write a short message, for example `docs: add data sources and plans`.
+3. Click **Commit All**.
+4. Click **Push** (the up-arrow). The branch name shows how many commits are ahead; push when it says ahead.
+
+Check the repo on github.com after each push. If a file is missing, it is outside the repo folder or it is listed in `.gitignore`.
+
+---
+
+# Step 1.5: Accumulate the data
+
+## A. Census, checked properly
+
+Run `python src/fetch_census.py`, then confirm that `data/raw/census_acs5_county.csv` exists.
+
+Do not open or save this file in Excel. Excel strips leading zeros from FIPS codes (`01001` becomes `1001`) and can silently overwrite the file. To inspect it, use Visual Studio (**File** > **Open** > **File...**) or PowerShell:
+
+```powershell
+Get-Content data\raw\census_acs5_county.csv -TotalCount 5
+```
+
+Checks, in Python or by eye:
+
+1. About 3,200 rows.
+2. Every `county_fips` is 5 characters.
+3. Look for large negative numbers in `median_income`. Those are Census codes for unavailable estimates. Count them and note the number for Part 2.
+
+## B. FCC downloads
+
+1. Go to broadbandmap.fcc.gov, open **Data Download** in the top navigation, then **Nationwide data**.
+2. Pick the newest version in the version selector.
+3. Download the fixed broadband summary by geography type file and the provider summary by geography type file.
+4. Unzip them into `data/raw/fcc/`, and add the as-of date to each name, for example `fcc_fixed_summary_<asof>.csv`.
+5. Read the file specification. The data download page links to documentation that describes each file's columns. Save it in `docs/` and note its name in the `Data Sources` notes for DS-01 and DS-02.
+
+File sizes: if a file is over about 50 MB, add `data/raw/fcc/` to `.gitignore` and write the download steps in `data/raw/README.md`.
+
+Capture the headers. In the Visual Studio terminal, run this for each file:
+
+```powershell
+Get-Content data\raw\fcc\<filename>.csv -TotalCount 3
+```
+
+Keep the output. Those are the real column names you clean against in Part 2.
+
+## C. ISP price labels
+
+1. Pick one fiber ISP as the primary price ladder and 1 or 2 others as cross-checks.
+2. On each ISP's site, find the plan pages and look for a **Broadband Facts** or broadband label link. It is often near the plan details or in the footer.
+3. Some sites ask for an address before they show plans. Use a generic public address in a served area, not your home address.
+4. For each plan, record the monthly price, the promotional period and price, and the price after the promotion.
+5. Pick four speed tiers (about 300, 500, 1000 and 2000 Mbps, or the nearest the ISP offers).
+
+Put the rows in `data/raw/plans_raw.csv`. The header is already in that file in this folder; copy it to your repo:
+
+```
+isp,plan_name,speed_down_mbps,speed_up_mbps,promo_price,promo_months,price_after_promo,label_url,accessed_date
+```
+
+Do not use placeholder or invented prices. Every number must come from a label you opened. Retail label prices exclude autopay discounts.
+
+## D. Register the sources in Airtable
+
+`Data Sources.csv` already holds DS-01 to DS-05. Fill the notes as you collect:
+
+| ds_id | name | publisher | origin | Notes to fill in |
+|---|---|---|---|---|
+| DS-01 | FCC fixed broadband summary by geography | FCC | Real | URL, as-of version, access date, raw file name |
+| DS-02 | FCC provider summary by geography | FCC | Real | Same |
+| DS-03 | ACS 5-year, B19013 and B11001, county | Census Bureau | Real | Vintage year, API endpoint without the key, raw file name |
+| DS-04 | ISP broadband labels | The ISP(s) | Real | Each label URL and access date |
+| DS-05 | Simulated subscriber base | You | Simulated | Script path (`src/...`, written in Part 3) |
+
+---
+
+# Step 1.6: Exit checklist
+
+Check each item before you move on:
+
+- [ ] The Airtable `Coverage gaps` view shows all 6 requirements, and every `coverage` cell reads `GAP`.
+- [ ] The `RAID Log` has 9 entries.
+- [ ] The first push is done. `docs/ba/00-project-charter.md` and `docs/ba/01-BRD.md` render on github.com.
+- [ ] The Airtable CSVs are in `docs/ba/airtable/` and `data/raw/plans_raw.csv` is in the repo.
+- [ ] `git status` shows a clean tree, and `.env` and any `.pbix` file are not tracked.
+- [ ] `data/raw/` contains the Census CSV, both FCC files (or a README that points to them), and `plans_raw.csv`.
+- [ ] DS-01 to DS-05 are logged.
+- [ ] A search of the repo for the first 8 characters of your key finds nothing. In Visual Studio: **Edit** > **Find and Replace** > **Find in Files**.
+
+---
+
+# Field list (copy for your notes)
+
+- **Requirements**: req_id (primary), title, type, description, priority, status, linked stories (link), linked tests (link), test count (rollup), coverage (formula)
+- **User Stories**: story_id (primary), as_a, i_want, so_that, acceptance_criteria, requirement (link)
+- **Data Sources**: ds_id (primary), name, publisher, URL, version or as-of date, access date, license or terms, raw file name, origin, dictionary entries (link)
+- **Data Dictionary**: table.column (primary), table, column, data type, description, origin, source (link), rules, example
+- **Test Cases**: tc_id (primary), title, type, requirement (link), steps, expected, actual, result, run date, evidence, defects (link)
+- **Defects**: def_id (primary), title, severity, test case (link), status, found date, fixed date
+- **RAID Log**: id (primary), type, description, impact, mitigation, status

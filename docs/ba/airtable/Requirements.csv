@@ -1,0 +1,7 @@
+req_id,title,type,description,priority,status
+BR-01,Report churn as hazard by tenure month on an at-risk basis,Business,Dashboard shows hazard by tenure month; blended rate shown only for contrast,Must,Draft
+BR-02,Show churn at the first full-price bill vs a no-promo control,Business,Spike ratio shown for promo and no-promo segments,Must,Draft
+BR-03,Compare 6-month churn after downgrade vs upgrade,Business,Rates computed only on changes with full follow-up,Must,Draft
+BR-04,Recommend save-offer timing,Business,"A tenure-month-11 flag is defined, with its observed churn rate at month 13",Should,Draft
+BR-05,Every figure reconciles from source to dashboard,Business,SQL and DAX results match to displayed precision,Must,Draft
+BR-06,"Publish site, documentation and dashboard publicly",Business,Vercel URL live; repo public; README complete,Should,Draft
