@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promo Churn Analysis</title>
+<meta name="description" content="Does churn rise when a promotional price ends? A business-analysis project with public broadband data, a simulated subscriber base, and a Power BI dashboard.">
+<style>
+  :root { --fg:#1f2328; --muted:#57606a; --bg:#f6f8fa; --card:#ffffff; --line:#d0d7de; --accent:#0969da; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width:960px; margin:0 auto; padding:24px 20px 64px; }
+  h1 { font-size:2rem; margin:0 0 4px; }
+  h2 { font-size:1.25rem; margin:32px 0 8px; border-bottom:1px solid var(--line); padding-bottom:4px; }
+  p { margin:0 0 12px; }
+  .sub { color:var(--muted); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:16px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:16px; }
+  .card .label { color:var(--muted); font-size:.85rem; }
+  .card .value { font-size:1.75rem; font-weight:700; }
+  .embed { position:relative; width:100%; padding-top:56.25%; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:#fff; }
+  .embed iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; }
+  th,td { text-align:left; padding:8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  ul { margin:0 0 12px 20px; }
+  footer { color:var(--muted); font-size:.85rem; margin-top:40px; border-top:1px solid var(--line); padding-top:12px; }
+  a { color:var(--accent); }
+  code { background:#eaeef2; padding:1px 4px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Promo Churn Analysis</h1>
+  <p class="sub">Does churn rise when a promotional price ends? A business-analysis project with public broadband data, a simulated subscriber base, and a Power BI dashboard.</p>
+
+  <h2>The finding</h2>
+  <p>Churn hazard is flat near 0.75 percent per month for tenure months 1 to 12. In tenure month 13, when the first full-price bill arrives, it rises to 3.37 percent. The spike ratio is 4.50.</p>
+  <div class="cards">
+    <div class="card"><div class="label">Spike ratio</div><div class="value">4.50</div></div>
+    <div class="card"><div class="label">Hazard at tenure 13</div><div class="value">3.37%</div></div>
+    <div class="card"><div class="label">Steady-state hazard</div><div class="value">0.75%</div></div>
+    <div class="card"><div class="label">ARPU</div><div class="value">156.79</div></div>
+  </div>
+  <p class="sub">The base is simulated, so the effect is planted (assumption A-01). The page shows the method, not the market.</p>
+
+  <h2>Dashboard</h2>
+  <div class="embed">
+    <iframe src="https://app.powerbi.com/view?r=eyJrIjoiZWRmYWE4MDAtMjk4MC00NTZiLWI3MjAtM2QwNDFjZWIxM2NmIiwidCI6IjAzNWRkZWY2LTI0MzMtNDhiNi04NTI2LTcwY2E4MTgxZjc2ZCIsImMiOjN9" title="Promo churn dashboard" allowfullscreen></iframe>
+  </div>
+  <p class="sub">Live embed. If it does not load, your browser blocks third-party frames; the screenshot is in the <a href="https://github.com/AmeyPSawant/promo-churn-analysis">repository</a>.</p>
+
+  <h2>Method</h2>
+  <ul>
+    <li>Download FCC broadband summaries by county and the Census ACS 5-year file.</li>
+    <li>Read four Frontier fiber plans from the provider's broadband labels. Promo price, promo months, and price after the promo.</li>
+    <li>Simulate 12,000 accounts over 24 months. Hazard is 0.7 percent per month, rising to 4.5 percent at tenure month 13 for the promo group.</li>
+    <li>Compare the promo group with a no-promo control. The control ratio is 0.87, close to 1.</li>
+    <li>Measure hazard on an at-risk basis, not a blended rate.</li>
+  </ul>
+
+  <h2>Sources</h2>
+  <table>
+    <tr><th>Source</th><th>What it holds</th></tr>
+    <tr><td>FCC fixed broadband summary</td><td>Availability by county, as of 2026-06-30</td></tr>
+    <tr><td>Census ACS 5-year, 2023</td><td>Median income and households by county</td></tr>
+    <tr><td>Frontier broadband labels</td><td>1,014 labels with real promo and rack prices</td></tr>
+    <tr><td>Simulated subscribers</td><td>12,000 accounts, 168,625 account-months</td></tr>
+  </table>
+
+  <h2>Limits</h2>
+  <ul>
+    <li>The subscriber base is simulated. The effect is planted. The page shows the method, not the market.</li>
+    <li>Frontier swaps two price fields in its label file and gives speeds in kbps. The project keeps the printed values and records the reading rule.</li>
+    <li>The Fiber 5 Gig upload shows 503 Mbps. This looks like a typing error in the source.</li>
+    <li>One row in the plans file is one market. The four plans may come from four markets.</li>
+  </ul>
+
+  <h2>Documents</h2>
+  <ul>
+    <li><a href="https://github.com/AmeyPSawant/promo-churn-analysis/blob/main/docs/ba/00-project-charter.md">Charter</a></li>
+    <li><a href="https://github.com/AmeyPSawant/promo-churn-analysis/blob/main/docs/ba/01-BRD.md">Business requirements</a></li>
+    <li><a href="https://github.com/AmeyPSawant/promo-churn-analysis/blob/main/docs/ba/02-status.md">Status</a></li>
+    <li><a href="https://github.com/AmeyPSawant/promo-churn-analysis/blob/main/docs/ba/03-powerbi-build.md">Power BI build sheet</a></li>
+    <li><a href="https://github.com/AmeyPSawant/promo-churn-analysis">Repository</a></li>
+  </ul>
+
+  <footer>Promo Churn Analysis. Free tools only. Public data and simulated subscribers.</footer>
+</main>
+</body>
+</html>
